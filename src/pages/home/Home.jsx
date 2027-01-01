@@ -105,7 +105,7 @@ export function Home() {
                         {profile?.targetWeightKg != null && <p>Cân nặng mục tiêu · {metric(profile.targetWeightKg, 'kg')}</p>}
                         {profile?.targetBodyFatPct != null && <p>BF% mục tiêu · {metric(profile.targetBodyFatPct, '%')}</p>}
                       </div>
-                      <Link className="btn-primary" to={profile ? '/ke-hoach' : '/ho-so'}>
+                      <Link className="btn-primary" to={'/ho-so'}>
                         {profile ? 'Cập nhật hồ sơ' : 'Thiết lập hồ sơ'}
                       </Link>
                     </>}
