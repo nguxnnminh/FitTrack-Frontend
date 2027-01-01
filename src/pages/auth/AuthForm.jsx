@@ -44,7 +44,7 @@ export function AuthForm({ registering = false }) {
     try {
       await submitAuth(registering ? 'register' : 'login', data);
       const returnTo = location.state?.returnTo;
-      const destination = ['/tai-khoan'].includes(returnTo?.split('?')[0])
+      const destination = ['/ho-so', '/so-do'].includes(returnTo?.split('?')[0])
         ? returnTo : '/';
       navigate(registering ? '/dang-nhap' : destination, {
         replace: true,
@@ -67,13 +67,35 @@ export function AuthForm({ registering = false }) {
               FITTRACK
             </div>
             <h2 style={{ fontSize: '1.75rem', marginTop: 24, color: 'var(--surface)' }}>
-              Tài khoản FitTrack
+              Theo dõi sức khỏe của bạn
             </h2>
             <p className="showcase-copy">
-              Đăng nhập để quản lý tài khoản của bạn.
+              Thiết lập mục tiêu và theo dõi số đo cơ thể theo ngày.
             </p>
           </div>
-          
+          <ul className="feature-list">
+            <li className="feature-item">
+              <Dumbbell size={18} aria-hidden="true" />
+              <div>
+                <strong>Hồ sơ cá nhân</strong>
+                <span>Nhập chiều cao, cân nặng và mức vận động.</span>
+              </div>
+            </li>
+            <li className="feature-item">
+              <Utensils size={18} aria-hidden="true" />
+              <div>
+                <strong>Nhu cầu năng lượng</strong>
+                <span>Xem BMR và TDEE ước tính từ hồ sơ.</span>
+              </div>
+            </li>
+            <li className="feature-item">
+              <Activity size={18} aria-hidden="true" />
+              <div>
+                <strong>Tiến độ nhất quán</strong>
+                <span>Xem lịch sử số đo và biểu đồ cân nặng.</span>
+              </div>
+            </li>
+          </ul>
         </aside>
 
         <section className="card" aria-label={title}>

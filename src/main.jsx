@@ -1,19 +1,23 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import { BrowserRouter, Navigate, Link, Route, Routes } from 'react-router';
+import { BrowserRouter, Link, Route, Routes } from 'react-router';
 import { ArrowRight } from 'lucide-react';
 import { PageLayout } from './components/layout/PageLayout.jsx';
 import { AuthForm } from './pages/auth/AuthForm.jsx';
+import { ProfilePage } from './pages/profile/ProfilePage.jsx';
 
+import { Home } from './pages/home/Home.jsx';
 import { AccountPage } from './pages/account/AccountPage.jsx';
 import './styles/common/style.css';
 import './styles/exercises/exercise-shell.css';
+import './styles/profile/profile.css';
 import './styles/design.css';
 
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>
     <Routes>
-      <Route path="/" element={<Navigate to="/tai-khoan" replace />} />
+      <Route path="/ho-so" element={<ProfilePage />} />
+      <Route path="/" element={<Home />} />
       <Route path="/tai-khoan" element={<AccountPage />} />
       <Route path="/dang-ky" element={<AuthForm key="register" registering />} />
       <Route path="/dang-nhap" element={<AuthForm key="login" />} />
