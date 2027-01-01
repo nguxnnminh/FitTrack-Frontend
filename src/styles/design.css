@@ -1,0 +1,159 @@
+/* Hệ thiết kế chung của FitTrack. Nạp sau cùng để mọi trang dùng một bộ chữ, thẻ và nút. */
+:root {
+  --font-body: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --page: #f5f5f7;
+  --canvas: #e9e9ec;
+  --sidebar: #222225;
+  --focus: #1766ba;
+  --radius-card: 22px;
+  --radius-field: 14px;
+  --text-title: clamp(28px, 3vw, 36px);
+  --text-section: 20px;
+  --text-card: 17px;
+  --text-body: 15px;
+  --text-meta: 13px;
+}
+body, button, input, select, textarea { font-family: var(--font-body); }
+body { font-size: var(--text-body); }
+
+/* Chữ: cùng một thang cỡ ở mọi trang */
+.fitness-shell h1, .auth-shell h1 { font-size: var(--text-title); font-weight: 600; line-height: 1.2; letter-spacing: -.022em; }
+.fitness-shell h2 { font-size: var(--text-section); line-height: 1.3; }
+.fitness-shell h3, .fitness-shell .exercise-row h2, .fitness-shell .food-card h2 { font-size: var(--text-card); line-height: 1.35; }
+.fitness-shell .weekly .wp-head .wp-title { font-size: var(--text-title); }
+.fitness-shell .weekly .wp-guide :is(h2, summary) { font-size: var(--text-meta); }
+.fitness-shell .stat-value { font-size: 30px; }
+.fitness-shell .page-intro { margin-bottom: 20px; }
+.fitness-shell strong { font-weight: 600; }
+
+/* Khung trang: nền xám chuyển sắc, thanh bên xám đậm, khung chính viền trắng */
+.fitness-shell { background: linear-gradient(180deg, #d9d9da, #929294); }
+@media (min-width: 761px) { .fitness-shell { grid-template-columns: 208px minmax(0, 1fr); gap: 16px; padding: 20px; } }
+.fitness-shell .page-main { min-height: calc(100dvh - 40px); padding: clamp(16px, 3vw, 36px); border: 2px solid #fff; border-radius: 34px; background: linear-gradient(160deg, #fbfbfb, #efeff0); box-shadow: 0 24px 60px #00000024; }
+.fitness-shell .app-bar, .fitness-shell .app-nav .nav-sheet { background: linear-gradient(180deg, #6a6a6c, #3f3f41); }
+@media (min-width: 761px) {
+  .fitness-shell .app-bar { top: 20px; min-height: calc(100dvh - 40px); border: 2px solid #ffffff3d; border-radius: 30px; background: linear-gradient(180deg, #6a6a6c, #3f3f41); backdrop-filter: none; box-shadow: 0 18px 40px #00000030; }
+  .fitness-shell .app-nav { gap: 12px; }
+  .fitness-shell .nav-pill { gap: 12px; padding: 4px 8px; color: #d6d6d8; }
+  .fitness-shell .nav-pill:hover { background: #ffffff12; }
+  .fitness-shell .nav-pill[aria-current="page"] { color: #fff; }
+  .fitness-shell .nav-pill svg { width: 40px; height: 40px; padding: 12px; background: #ffffff14; }
+  .fitness-shell .nav-pill[aria-current="page"] svg { background: #fff; color: #dc6342; box-shadow: 0 6px 16px #00000040; }
+}
+
+/* Thẻ mềm, nổi khối */
+.fitness-shell .card:not(.card--dark, .fitness-cues, .fitness-filters, .food-filter, .food-heading) { border-color: #fff; box-shadow: 0 10px 28px #0000000d; }
+.fitness-shell .card--dark, .fitness-shell .fitness-cues, .food-page .food-detail-card:has(#food-source), .choice-panel {
+  background: linear-gradient(160deg, #6a6a6c, #38383a); border-color: #ffffff30; box-shadow: 0 14px 30px #00000026;
+}
+.fitness-shell .btn-primary:not(:disabled) { box-shadow: 0 8px 20px #e0694433; }
+
+/* Trang chủ */
+.fitness-shell .overview-left > div:first-child h1 { max-width: 12ch; font-size: clamp(34px, 4.4vw, 58px); font-weight: 500; line-height: 1.05; letter-spacing: -.03em; }
+.fitness-shell .session-banner { gap: 20px; border: 2px solid #fff; border-radius: 28px; background: linear-gradient(150deg, #f4f4f5, #e9e9eb); box-shadow: 0 10px 28px #0000000d; }
+.session-banner-row > div { margin-right: auto; font-size: 18px; }
+.goal-badge { display: grid; place-items: center; order: 2; width: 48px; height: 48px; border-radius: 50%; background: #e06a47; color: #fff; box-shadow: 0 0 0 6px #e06a4724, 0 8px 20px #e06a4766; }
+.session-banner-row .btn-primary { order: 1; }
+.goal-track { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; padding: 6px 16px 6px 6px; border-radius: 999px; background: #e2e2e5; font-size: var(--text-meta); color: var(--muted); }
+.goal-track-bar { width: 32px; height: 32px; border-radius: 999px; background: #fff; box-shadow: 0 4px 10px #0000001f; }
+.fitness-shell .quick-actions { gap: 10px; }
+.fitness-shell .quick-action-card { gap: 10px; padding: 10px 6px 14px; border: 2px solid #fff; border-radius: 999px; background: linear-gradient(180deg, #ececee, #f7f7f8); font-size: var(--text-meta); transition: transform .25s var(--ease-spring); }
+.fitness-shell .quick-action-card:hover { transform: translateY(-3px); }
+.fitness-shell .quick-action-icon { width: 52px; height: 52px; background: #fff; color: var(--ink); box-shadow: 0 6px 16px #00000014; }
+.fitness-shell .overview-top > .card { border-radius: 28px; background: linear-gradient(180deg, #f8e6e0, #ededee 30%); }
+.fitness-shell .minutes-track { width: 7px; }
+
+/* Ô nhập và ô chọn */
+.fitness-shell :is(input:not([type="radio"], [type="checkbox"]), select),
+.auth-shell input:not([type="radio"], [type="checkbox"]) { min-height: var(--control-height); border-radius: var(--radius-field); }
+.fitness-shell .profile-fields :is(input:not([type="radio"]), select) { border-radius: var(--radius-field); }
+.fitness-shell .difficulty-field .difficulty-stars { border-radius: var(--radius-field); }
+
+/* Nút phụ: một kiểu cho toàn bộ */
+.fitness-shell :is(.exercise-controls button, .food-neutral, .weekly button:not(.btn-primary, .wp-ghost, .wp-compact, .wp-thumbnail-button, .exercise-media-toggle, .wp-week button)) {
+  border: 1px solid var(--border); border-radius: 999px; font-size: 14px; font-weight: 600;
+}
+.btn-primary { font-size: 14px; }
+button.text-link { padding: 0 4px; border: 0; background: none; font: inherit; font-weight: 600; cursor: pointer; }
+.quiet-link { color: var(--muted); }
+
+/* Nút quay lại */
+.btn-back {
+  display: inline-flex; align-items: center; justify-self: start; gap: 10px; min-height: 44px; padding: 5px 18px 5px 6px;
+  border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--ink);
+  font: inherit; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; transition: transform .25s var(--ease-spring), border-color .2s;
+}
+.btn-back svg { width: 32px; height: 32px; padding: 8px; border-radius: 50%; background: var(--surface-muted); transition: background-color .2s, color .2s; }
+.btn-back:hover { border-color: var(--ink); }
+.btn-back:hover svg { background: var(--ink); color: #fff; }
+.btn-back:active { transform: scale(.97); }
+.btn-back:disabled { opacity: .5; cursor: default; }
+.btn-back[hidden] { display: none; }
+
+@media (max-width: 760px) {
+  .fitness-shell .page-main { border-radius: 28px; }
+  .fitness-shell .quick-actions { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .fitness-shell .quick-action-card { font-size: 11px; }
+  .fitness-shell .quick-action-icon { width: 44px; height: 44px; }
+  .session-banner-row > div { flex: 1; }
+  .session-banner-row .btn-primary { order: 3; width: 100%; }
+}
+
+/* Thông báo nổi */
+.toast {
+  position: fixed; z-index: 1000; top: 20px; right: 20px; display: flex; align-items: center; gap: 12px;
+  width: min(400px, calc(100vw - 24px)); padding: 12px 12px 12px 16px; border: 1px solid var(--border); border-left: 6px solid #1c7c43;
+  border-radius: 16px; background: #fff; box-shadow: 0 16px 40px #0000002e; font-size: var(--text-body); font-weight: 600; animation: toast-in .35s var(--ease-spring);
+}
+.toast > svg { flex: none; color: #1c7c43; }
+.toast p { flex: 1; min-width: 0; margin: 0; }
+.toast button { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border: 0; border-radius: 50%; background: none; color: var(--muted); cursor: pointer; }
+.toast button:hover { background: var(--surface-muted); }
+.toast--error { border-left-color: #b3261e; }
+.toast--error > svg { color: #b3261e; }
+.toast--info { border-left-color: var(--focus); }
+.toast--info > svg { color: var(--focus); }
+@keyframes toast-in { from { opacity: 0; transform: translateY(-12px); } }
+@media (max-width: 600px) { .toast { top: 12px; right: 12px; } }
+
+/* Minh họa: không khung bo tròn, ảnh và video dùng cùng một khung nên khi phát không đổi kích thước */
+.fitness-shell :is(.wp-panel, .fitness-feature-media) .exercise-media-toggle { grid-template-columns: minmax(0, 1fr); width: 100%; padding: 0; border: 0; border-radius: 0; background: none; transform: none; }
+.fitness-shell :is(.wp-panel, .fitness-feature-media) .exercise-media-image { width: min(100%, 520px); height: auto; max-height: none; aspect-ratio: 1; object-fit: contain; border-radius: 14px; }
+.fitness-shell :is(.wp-panel, .fitness-feature-media) .exercise-preview--wide .exercise-media-image { aspect-ratio: 16 / 9; }
+
+/* Trang chủ: thẻ mục tiêu cao bằng lịch */
+.fitness-shell .overview-top { align-items: stretch; }
+.fitness-shell .overview-left { grid-template-rows: auto 1fr; align-content: stretch; }
+.fitness-shell .session-banner { align-content: space-between; }
+
+/* Hộp xác nhận: Hủy bên trái, xác nhận bên phải */
+.weekly .wp-dialog-actions { justify-content: space-between; margin-top: 24px; }
+
+/* Chuyển động: thẻ hiện dần, bảng trượt và hộp thoại mở, đóng mượt */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+@keyframes fade { from { opacity: 0; } }
+@keyframes slide-in { from { transform: translateX(100%); } }
+@keyframes slide-out { to { transform: translateX(100%); } }
+@keyframes pop-in { from { opacity: 0; transform: translateY(16px) scale(.94); } }
+@keyframes pop-out { to { opacity: 0; transform: translateY(10px) scale(.96); } }
+@keyframes fade-out { to { opacity: 0; } }
+
+.fitness-shell .page-main > *, .fitness-shell .weekly > *, .auth-shell > * { animation: rise .45s var(--ease-spring) backwards; }
+.fitness-shell :is(.overview-bottom, .fitness-results, .food-cards) > *, .fitness-shell .weekly .wp-card { animation: rise .45s var(--ease-spring) backwards; }
+.fitness-shell :is(.overview-bottom, .fitness-results, .food-cards) > :nth-child(2) { animation-delay: .06s; }
+.fitness-shell :is(.overview-bottom, .fitness-results, .food-cards) > :nth-child(3) { animation-delay: .12s; }
+.fitness-shell :is(.overview-bottom, .fitness-results, .food-cards) > :nth-child(n+4) { animation-delay: .18s; }
+.fitness-shell .profile-form fieldset[data-profile-step]:not([hidden]) { animation: rise .35s var(--ease-spring) backwards; }
+.fitness-shell .nav-sheet { animation: pop-in .25s var(--ease-spring); }
+.fitness-shell details[open] > :not(summary) { animation: rise .3s var(--ease-spring); }
+
+.weekly dialog[open] { animation: slide-in .38s var(--ease-spring); }
+.weekly dialog[open]::backdrop { animation: fade .3s ease; }
+.weekly .wp-schedule-dialog[open] { animation: pop-in .3s var(--ease-spring); }
+.weekly dialog[data-closing] { animation: slide-out .2s ease-in forwards; pointer-events: none; }
+.weekly .wp-schedule-dialog[data-closing] { animation: pop-out .2s ease-in forwards; }
+.weekly dialog[data-closing]::backdrop { animation: fade-out .2s ease-in forwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after, *::backdrop { animation: none !important; transition: none !important; }
+}

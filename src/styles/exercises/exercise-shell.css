@@ -1,0 +1,420 @@
+/*
+  Mục lục
+  1. Font (biến màu nằm ở common/style.css)
+  2. Khung trang, thanh bên
+  3. Thành phần chung (tiêu đề, thẻ, nút, form)
+  4. Trang chủ và tài khoản
+  5. Danh sách bài tập: bộ lọc
+  6. Danh sách bài tập: lọc nhóm cơ
+  7. Danh sách bài tập: thẻ bài tập
+  8. Minh họa động tác
+  9. Chi tiết bài tập
+  10. Độ khó (sao)
+  11. Quản trị
+  12. Responsive
+*/
+
+/* 1. Font (biến màu nằm ở common/style.css) */
+@font-face { font-family: 'Be Vietnam Pro'; src: url('../../fonts/BeVietnamPro-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('../../fonts/BeVietnamPro-Medium.ttf') format('truetype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Be Vietnam Pro'; src: url('../../fonts/BeVietnamPro-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+
+/* 2. Khung trang, thanh bên */
+.fitness-shell {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  align-items: start;
+  gap: 20px;
+  padding: 24px;
+  background: linear-gradient(135deg, #a9a9a9, #d8d8d6);
+  font-family: var(--font-body);
+  color: var(--ink);
+}
+.fitness-shell .page-main {
+  width: 100%; max-width: none; min-width: 0; min-height: calc(100dvh - 40px); margin: 0;
+  padding: 32px; border: 2px solid #fff; border-radius: 32px; background: var(--page);
+}
+.fitness-shell .app-bar {
+  position: sticky; top: 20px; min-height: calc(100dvh - 48px);
+  border: 0; border-radius: 28px; background: var(--sidebar); color: white;
+}
+.fitness-shell .app-bar-inner { display: grid; min-width: 0; gap: 24px; padding: 20px 14px; }
+.fitness-shell .brand { padding-inline: 4px; font-size: 20px; font-style: normal; font-weight: 600; }
+.fitness-shell .app-nav { display: grid; gap: 8px; }
+.fitness-shell .nav-pill {
+  display: flex; align-items: center; justify-content: flex-start; gap: 8px;
+  min-height: 44px; padding: 6px 10px; border: 0; border-radius: 999px;
+  background: none; color: white; font: inherit; text-decoration: none; cursor: pointer;
+  transition: transform .25s var(--ease-spring), background-color .2s;
+}
+.fitness-shell .nav-pill:active { transform: scale(.97); transition-duration: .08s; }
+.fitness-shell .nav-pill:hover { background: #555; }
+.fitness-shell .nav-pill svg { width: 36px; height: 36px; padding: 10px; border-radius: 50%; background: #585858; }
+.fitness-shell .nav-pill[aria-current="page"] { background: transparent; color: white; font-weight: 600; }
+.fitness-shell .nav-pill[aria-current="page"] svg { background: white; color: var(--accent); }
+
+@media (min-width: 761px) {
+  .fitness-shell .app-bar, .fitness-shell .app-bar-inner, .fitness-shell .app-nav { display: flex; flex-direction: column; }
+  .fitness-shell .app-bar-inner, .fitness-shell .app-nav { flex: 1; }
+  .fitness-shell .app-nav button.nav-pill { margin-top: auto; }
+  /* Chất liệu trong mờ chỉ đặt trên desktop: backdrop-filter ở .app-bar sẽ làm thanh dưới mobile hết dính đáy */
+  .fitness-shell .app-bar { background: #3c3c3ee0; backdrop-filter: blur(24px) saturate(180%); box-shadow: inset 0 0 0 1px #ffffff14, 0 12px 32px #16161626; }
+}
+
+/* 3. Thành phần chung */
+.fitness-shell .page-intro { margin-bottom: 28px; }
+.fitness-shell h1 { font-size: clamp(32px, 4vw, 48px); font-style: normal; font-weight: 600; letter-spacing: -.022em; line-height: 1.08; overflow-wrap: anywhere; }
+.fitness-shell h2 { font-size: 22px; font-style: normal; font-weight: 600; letter-spacing: -.012em; }
+.fitness-shell h3 { font-size: 18px; font-style: normal; font-weight: 600; letter-spacing: 0; }
+/* Tên bài trong thẻ giữ cỡ nhỏ hơn tiêu đề mục */
+.fitness-shell .exercise-row h2 { font-size: 18px; letter-spacing: 0; line-height: 1.3; }
+.fitness-shell .section-stack { gap: 20px; }
+.fitness-shell .section-stack > .btn-primary { justify-self: end; }
+.fitness-shell .card {
+  align-content: start; padding: 24px; border: 1px solid transparent; border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+.fitness-shell .card--dark { background: #454545; border-color: #454545; color: white; }
+.fitness-shell .exercise-form { display: grid; gap: 16px; }
+.fitness-shell .exercise-form input:not([type="checkbox"]), .fitness-shell .exercise-form select {
+  min-height: var(--control-height); padding-inline: 14px; border-radius: 999px; background: var(--surface-subtle);
+}
+.fitness-shell .exercise-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.fitness-shell .exercise-controls button, .fitness-shell .fitness-error button {
+  min-height: var(--control-height); padding-inline: 16px; border: 1px solid var(--border-control); border-radius: 999px;
+  background: white; color: var(--ink); font: inherit; cursor: pointer;
+}
+.fitness-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* 4. Trang chủ và tài khoản */
+.fitness-shell .session-banner { padding: 24px; border: 1px solid transparent; border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+.fitness-shell .progress-track { padding: 8px 16px 8px 8px; }
+.fitness-shell .progress-fill { width: 0; height: 24px; }
+.fitness-shell .quick-action-card { align-content: start; border: 1px solid transparent; border-radius: var(--radius-card); background: var(--surface); box-shadow: var(--shadow-card); }
+.fitness-shell .quick-action-card:hover { background: var(--surface-subtle); }
+.fitness-shell .quick-action-icon { width: 48px; height: 48px; background: var(--status-background); color: var(--accent); }
+.fitness-shell .calendar-day { width: 100%; max-width: 48px; height: auto; aspect-ratio: 1; }
+.fitness-shell .calendar-day--today { color: var(--ink); }
+.fitness-shell .page-main p a:not([class]) { color: var(--accent); overflow-wrap: anywhere; }
+.fitness-shell .overview-bottom .card { display: flex; flex-direction: column; gap: 12px; }
+.fitness-shell .overview-bottom .card > a { display: inline-flex; align-items: center; min-height: var(--control-height); margin-top: auto; }
+.fitness-shell .overview-bottom h3 { color: var(--muted); font-size: 15px; }
+.fitness-shell .overview-bottom .card--dark h3 { color: #d4d4d4; }
+.stat-list { display: grid; gap: 12px; margin: 0; }
+.stat-list dt { color: var(--muted); font-weight: 400; }
+.stat-list dd { margin: 0; color: var(--ink); font-size: 24px; font-weight: 600; letter-spacing: -.015em; }
+
+/* 5. Bộ lọc: tiêu đề một hàng; tìm kiếm, thiết bị, độ khó, nút cùng một hàng */
+.fitness-shell .fitness-filters {
+  display: grid; grid-template-columns: minmax(220px, 1fr) minmax(170px, 220px) 240px auto;
+  align-items: end; gap: 16px;
+  padding: 0; border: 0; background: none; box-shadow: none;
+}
+.fitness-shell .fitness-filters h1 { grid-column: 1 / -1; margin: 0; }
+.fitness-shell .fitness-filters .field { display: grid; gap: 8px; margin: 0; }
+.fitness-shell .fitness-filters .field > span { font: inherit; }
+.fitness-shell .fitness-filters input:not([type="checkbox"]):not([type="radio"]),
+.fitness-shell .fitness-filters select { height: var(--control-height); min-height: var(--control-height); border-color: #ddd; background: #fff; }
+.fitness-shell .fitness-filter-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.fitness-shell .fitness-filter-actions > * { min-height: var(--control-height); white-space: nowrap; }
+
+/* 6. Lọc nhóm cơ */
+.fitness-library { display: grid; grid-template-columns: 220px minmax(0, 1fr); align-items: start; }
+.fitness-library > :not(.fitness-muscle-panel, .fitness-library-results) { grid-column: 1 / -1; }
+.fitness-library-results { display: grid; gap: 12px; min-width: 0; }
+.fitness-shell .fitness-muscle-panel { gap: 8px; padding: 20px 16px; }
+.muscle-map { display: flex; justify-content: center; gap: 16px; margin-block: 8px; }
+.muscle-map svg { width: 90px; height: 189px; }
+.fitness-muscle-panel .muscle-map { gap: 8px; }
+.fitness-muscle-panel .muscle-map svg { width: 80px; height: 168px; }
+.fitness-muscle-mobile { display: none; }
+.fitness-muscle-options { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.fitness-muscle-options a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px;
+  border: 1px solid #ddd; border-radius: 999px; color: var(--ink); font-size: 14px; text-decoration: none;
+}
+.fitness-muscle-options a[aria-current] { border-color: #161616; background: #161616; color: white; }
+.fitness-muscle-panel .fitness-muscle-options { gap: 8px; margin-top: 0; }
+.fitness-muscle-panel .fitness-muscle-options a { flex: 1 0 auto; justify-content: center; padding: 0 12px; font-size: 13px; white-space: nowrap; }
+.fitness-muscle-panel .fitness-muscle-options a:first-child { flex-basis: 100%; }
+
+/* 7. Thẻ bài tập: hình ở trên, tên và thông tin ở dưới */
+.fitness-results { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+.fitness-results-admin { grid-template-columns: 1fr; gap: 20px; }
+.fitness-results .exercise-row { display: flex; flex-direction: column; gap: 8px; }
+.fitness-shell .exercise-row h2 a { color: var(--ink); text-decoration: none; text-underline-offset: 4px; }
+.fitness-shell .exercise-row h2 a:hover { text-decoration: underline; }
+.fitness-shell .exercise-row > p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.fitness-shell .fitness-results:not(.fitness-results-admin) .exercise-row {
+  padding: 16px; transition: transform .16s ease, box-shadow .16s ease;
+}
+.fitness-shell .fitness-results:not(.fitness-results-admin) .exercise-row:hover { transform: translateY(-3px); box-shadow: 0 10px 24px #16161618; }
+/* Bài chưa có hình vẫn giữ tên và thông tin ở đáy thẻ, thẳng hàng với thẻ bên cạnh */
+.fitness-shell .fitness-results:not(.fitness-results-admin) .exercise-row:not(:has(.exercise-preview))::before {
+  content: 'Chưa có minh họa'; order: -1; flex: 1; display: grid; place-items: center; min-height: 160px;
+  border-radius: 16px; background: var(--surface-subtle); color: var(--muted); font-size: 13px;
+}
+
+/* 8. Minh họa động tác */
+.fitness-shell .exercise-preview { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 8px; }
+.fitness-shell .exercise-preview > div:not([hidden]) { display: grid; justify-items: center; gap: 8px; width: 100%; text-align: center; }
+.fitness-shell .exercise-preview .btn-primary { min-height: 40px; padding: 8px 18px; font-size: 14px; }
+.fitness-shell .exercise-media-toggle {
+  display: grid; justify-items: center; gap: 8px; max-width: 100%; padding: 8px;
+  border: 1px solid #ddd; border-radius: 20px; background: var(--surface-subtle);
+  color: var(--ink); font: inherit; cursor: pointer;
+}
+.fitness-shell .exercise-media-toggle span { display: grid; place-items: center; min-height: 44px; padding-inline: 8px; }
+.fitness-shell .exercise-media-image { display: block; max-width: 100%; height: auto; border-radius: 8px; }
+.fitness-shell .exercise-animation { display: block; width: min(100%, 380px); height: auto; aspect-ratio: 1; object-fit: contain; border-radius: 16px; background: white; }
+.fitness-shell .exercise-credit { color: var(--muted); }
+.fitness-shell .exercise-credit a { color: var(--accent); }
+
+/* Minh họa trong thẻ ở danh sách */
+.fitness-results .exercise-row .exercise-preview { order: -1; width: 100%; }
+.fitness-results .exercise-row .exercise-credit { margin: 0; font-size: 12px; }
+.fitness-shell .fitness-results .exercise-media-toggle { width: 100%; border: 0; background: #fbece6; }
+.fitness-shell .fitness-results .exercise-media-toggle span { min-height: 32px; color: var(--accent); font-size: 13px; }
+.fitness-results .exercise-row .exercise-media-image { width: min(100%, 180px); aspect-ratio: 1; object-fit: contain; }
+.fitness-shell .fitness-results:not(.fitness-results-admin) .exercise-media-toggle { gap: 0; padding: 4px; background: #fff; }
+.fitness-shell .fitness-results:not(.fitness-results-admin) .exercise-media-image { width: min(100%, 220px); }
+.fitness-shell .fitness-results .exercise-animation { width: min(100%, 220px); }
+
+/* 9. Chi tiết bài tập */
+.fitness-back { color: var(--accent); }
+.fitness-detail-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: start; gap: 20px; }
+.fitness-detail-cards, .fitness-media-column { display: grid; gap: 16px; min-width: 0; }
+.fitness-info-card { display: grid; gap: 10px; }
+.fitness-shell .fitness-cues { background: #454545; color: white; }
+
+.fitness-feature-media { display: grid; place-items: center; min-height: 420px; }
+.fitness-shell .fitness-feature-media .exercise-preview { width: 100%; }
+.fitness-shell .fitness-feature-media .exercise-media-toggle { width: 100%; padding: 0; border: 0; background: white; }
+.fitness-shell .fitness-feature-media .exercise-media-image { width: min(100%, 420px); }
+
+/* Cơ tác động, các bước thực hiện, mẹo, nguồn */
+.exercise-targets { display:grid; grid-template-columns: 1fr 1fr; align-items:center; gap:16px; }
+.exercise-targets > * { min-width:0; max-width:100%; }
+.exercise-targets strong { display:block; color:var(--accent); }
+.exercise-targets p + p { margin-top:12px; }
+.exercise-steps { display:grid; gap:22px; padding:0; margin:8px 0 0; list-style:none; counter-reset:step; }
+.exercise-steps li { display:grid; grid-template-columns:32px 1fr; gap:14px; line-height:1.6; counter-increment:step; }
+.exercise-steps li::before { content:counter(step); display:grid; place-items:center; width:32px; height:32px; color:white; background:#161616; border-radius:50%; font-size:14px; }
+.fitness-shell .fitness-cues p { color: white; }
+@media (min-width:1100px) and (min-height:800px) {
+  .fitness-detail-grid .fitness-media-column { position:sticky; top:20px; }
+}
+
+.fitness-shell .exercise-tip { margin-top: 10px; padding: 16px 20px; border-radius: 18px; background: var(--status-background); }
+.fitness-shell .exercise-tip h3 { margin: 0 0 6px; font-size: 16px; font-weight: 600; color: var(--status-ink); }
+.fitness-shell .exercise-tip p { margin: 0; color: #161616; line-height: 1.6; }
+.exercise-source { color: #555; font-size: 14px; }
+.exercise-source a { color: var(--accent); text-decoration: underline; }
+
+/* Thiết bị, độ khó: xếp dọc, nhãn bên trái, giá trị bên phải */
+.fitness-facts { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.fitness-facts dt { color: var(--muted); }
+.fitness-facts dd { font-weight: 600; }
+.fitness-shell .fitness-facts > .card {
+  display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 12px; padding: 16px 20px;
+}
+.fitness-shell .fitness-facts > .card > :is(h2, dt) { margin: 0; color: var(--muted); font-size: 14px; font-weight: 500; }
+.fitness-shell .fitness-facts > .card > :not(h2, dt) { justify-self: end; margin: 0; text-align: right; }
+
+/* Ảnh thiết bị (giữ nguyên kích thước) */
+.fitness-shell .fitness-facts > .card > .equipment-photo {
+  display: grid; grid-column: 1 / -1; justify-self: stretch; justify-items: center; gap: 6px;
+  font-size: 14px; text-align: center;
+}
+.equipment-photo img { width: 100%; height: 104px; object-fit: contain; border-radius: 12px; }
+.equipment-photo small { color: var(--muted); font-size: 12px; font-weight: 400; }
+.equipment-photo a { color: var(--accent); }
+
+/* 10. Độ khó (sao) */
+.difficulty-stars { display: inline-flex; align-items: center; gap: 2px; vertical-align: middle; }
+.difficulty-stars svg { display: block; }
+.star-filled { color: #edb20b; }
+.star-empty { color: #aaa; }
+.fitness-shell .exercise-row .difficulty-stars svg { width: 16px; height: 16px; }
+
+/* Ô chọn sao trong bộ lọc và form */
+.difficulty-field .difficulty-stars {
+  width: 100%; height: var(--control-height); gap: 0; padding: 0 4px;
+  border-radius: 999px; background: #eeeeec;
+}
+.difficulty-field label { position: relative; display: grid; flex: 1; place-items: center; height: var(--control-height); cursor: pointer; }
+.fitness-shell .difficulty-field input[type="radio"] { position: absolute; inset: 0; width: 100%; min-width: 0; height: 100%; margin: 0; padding: 0; opacity: 0; cursor: pointer; }
+.difficulty-field label:has(:focus-visible) { outline: 2px solid #161616; border-radius: 8px; }
+.fitness-shell .fitness-filters .difficulty-stars { border: 1px solid #ddd; background: #fff; }
+
+/* Giảm trong suốt, tăng tương phản: thanh điều hướng đặc */
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .fitness-shell .app-bar, .fitness-shell .app-nav { backdrop-filter: none !important; }
+}
+@media (max-width: 760px) and (prefers-reduced-transparency: reduce), (max-width: 760px) and (prefers-contrast: more) {
+  .fitness-shell .app-nav { background: var(--sidebar) !important; }
+}
+
+/* 11. Quản trị */
+.fitness-shell-admin { padding-left: 0; }
+.fitness-shell-admin .app-bar { border-radius: 0 28px 28px 0; }
+.fitness-shell-admin .page-main { border-radius: 24px; }
+.fitness-shell .fitness-admin-table { overflow-x: auto; padding: 12px 20px; }
+.fitness-admin-table table { width: 100%; min-width: 560px; border-collapse: collapse; text-align: left; }
+.fitness-admin-table th, .fitness-admin-table td { padding: 12px 8px; border-bottom: 1px solid #e6e6e4; vertical-align: middle; }
+.fitness-admin-table thead th { color: var(--muted); font-size: 14px; }
+.fitness-admin-table tbody tr:last-child > * { border-bottom: 0; }
+.fitness-public-status, .fitness-hidden-status { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 13px; }
+.fitness-public-status { background: var(--status-background); color: var(--status-ink); }
+.fitness-hidden-status { background: #eeeeec; color: #454545; }
+
+/* 12. Responsive (xếp từ màn hình lớn đến nhỏ) */
+@media (max-width: 1320px) {
+  .fitness-shell .fitness-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fitness-shell .fitness-filter-actions { grid-column: 1 / -1; }
+}
+
+@media (max-width: 1050px) {
+  .fitness-library, .fitness-detail-grid { grid-template-columns: minmax(0, 1fr); }
+  .fitness-muscle-panel { display: none; }
+  .fitness-muscle-mobile { display: block; }
+  .fitness-shell .account-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .fitness-shell { grid-template-columns: minmax(0, 1fr); align-content: start; gap: 12px; padding: 12px 12px calc(96px + env(safe-area-inset-bottom)); }
+  .fitness-shell .page-main { min-height: 0; padding: 20px 16px; }
+  .fitness-shell .card { padding: 20px; }
+  .fitness-shell .card.fitness-filters { padding: 0; }
+
+  .fitness-shell .app-bar { position: static; min-height: 0; border-radius: 24px; }
+  .fitness-shell .app-bar-inner { padding: 10px 16px; }
+  .fitness-shell .app-nav {
+    position: fixed; z-index: 4; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); left: 12px;
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 6px; border-radius: 28px; background: #3c3c3ee0;
+    backdrop-filter: blur(24px) saturate(180%); box-shadow: inset 0 0 0 1px #ffffff14, 0 12px 32px #16161626;
+  }
+  .fitness-shell .nav-pill, .fitness-shell .nav-pill[aria-current="page"] {
+    flex-direction: column; justify-content: center; gap: 2px; min-width: 0; padding: 4px 2px;
+    font-size: 11px; line-height: 1.15; text-align: center;
+  }
+  .fitness-shell .nav-pill svg, .fitness-shell .nav-pill[aria-current="page"] svg { flex-shrink: 0; width: 16px; height: 16px; padding: 0; background: transparent; }
+  .fitness-shell .nav-pill[aria-current="page"] { background: white; color: var(--accent); }
+
+  .fitness-shell .fitness-filters { grid-template-columns: minmax(0, 1fr); }
+  .fitness-feature-media { min-height: 0; }
+  .fitness-shell .fitness-feature-media .exercise-media-image { width: min(100%, 220px); }
+
+  .fitness-shell-admin { padding-left: 12px; }
+  .fitness-shell-admin .page-main { border-radius: 32px; }
+}
+
+.fitness-shell .nav-more, .fitness-shell .nav-sheet { display: none; }
+.filter-chip { display: inline-flex; align-items: center; gap: 10px; min-height: var(--control-height); padding: 0 12px 0 18px; border-radius: 999px; background: #161616; color: #fff; text-decoration: none; font-size: 14px; }
+.filter-chip span { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #ffffff2b; font-size: 18px; line-height: 1; }
+@media (max-width: 760px) {
+  .fitness-shell .app-nav .nav-secondary { display: none; }
+  .fitness-shell .app-nav .nav-more { display: flex; }
+  .fitness-shell .app-nav > .nav-pill,
+  .fitness-shell .app-nav > .nav-pill[aria-current="page"] {
+    height: 56px; margin: 0; border-radius: 22px; font-weight: 500;
+  }
+  .fitness-shell .app-nav > .nav-pill span { display: inline; position: static; width: auto; height: auto; clip-path: none; opacity: 1; font-size: 11px; }
+  .fitness-shell .nav-sheet { display: grid; position: absolute; right: 0; bottom: calc(100% + 8px); min-width: 200px; gap: 4px; padding: 8px; border-radius: 20px; background: #454545; box-shadow: 0 12px 32px #16161640; }
+  .fitness-shell .nav-sheet .nav-pill, .fitness-shell .app-nav .nav-sheet .nav-secondary { display: grid; grid-template-columns: 18px minmax(0, 1fr); column-gap: 10px; align-items: center; justify-items: start; width: 100%; padding-inline: 12px; text-align: left; color: #fff; background: transparent; font-size: 14px; }
+}
+@media (max-width: 760px) {
+  .fitness-shell:not(.fitness-shell-admin) .app-bar .app-nav .nav-pill span, .fitness-shell .app-bar .app-nav .nav-pill span { display: inline !important; position: static !important; width: auto !important; height: auto !important; margin: 0 !important; overflow: visible !important; clip: auto !important; clip-path: none !important; opacity: 1 !important; font-size: 11px; }
+  .fitness-shell .app-bar .app-nav .nav-sheet .nav-pill span { font-size: 14px; }
+}
+
+/* Mũi tên ô chọn cách viền phải 16px */
+.fitness-shell .fitness-filters select {
+  appearance: none; padding-right: 44px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23161616' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center;
+}
+/* ===== Đồng bộ các trang ===== */
+.fitness-shell .page-main > * { max-width: 1180px; margin-inline: auto; }
+.fitness-shell select { appearance: none; padding-right: 44px; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23161616' stroke-width='2'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center; }
+.fitness-shell :is(input:not([type="checkbox"], [type="radio"]), select) { min-height: var(--control-height); }
+.fitness-shell .overview-top { grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr); align-items: start; }
+.fitness-shell .overview-left { align-content: start; }
+.fitness-shell .account-grid .profile-summary { border-bottom: 0; padding-bottom: 0; }
+.password-panel summary { cursor: pointer; }
+.password-panel summary::after { content: "+"; margin-left: auto; font-size: 24px; }
+.password-panel[open] summary::after { content: "−"; }
+.password-panel[open] form { margin-top: 20px; }
+@media (max-width: 1050px) { .fitness-shell .overview-top { grid-template-columns: minmax(0, 1fr); } }
+
+/* Hình cơ thể chi tiết */
+.fitness-shell .muscle-map { padding: 16px 8px; background: none; gap: 20px; }
+.fitness-shell .muscle-map svg { width: min(45%, 140px); height: auto; }
+.fitness-shell .fitness-muscle-panel .muscle-map { gap: 4px; padding: 10px 4px; }
+
+.muscle-map-wrap { min-width: 0; }
+.fitness-shell .muscle-map [role="button"] [data-muscle] { cursor: pointer; }
+.fitness-shell .muscle-map [role="button"]:is(:hover, :focus-visible) path {
+  stroke: #873310;
+  stroke-width: 1.5;
+}
+.muscle-map-mobile { grid-column: 1 / -1; }
+.muscle-map-mobile summary { cursor: pointer; padding: 12px 0; }
+
+/* ===== Bố cục trang chi tiết bài tập ===== */
+.fitness-shell .fitness-detail-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.fitness-shell .fitness-detail-head h1 { margin: 0; }
+.fitness-shell .fitness-detail-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.fitness-shell .fitness-detail-cards { display: contents; }
+.fitness-shell .fitness-detail-grid > .fitness-media-column { grid-column: 1; grid-row: 1 / span 2; align-self: stretch; grid-template-rows: 1fr; }
+.fitness-shell .fitness-detail-cards > section:first-of-type { grid-column: 2; grid-row: 1; }
+.fitness-shell .fitness-detail-grid > .fitness-facts { grid-column: 2; grid-row: 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0; align-self: stretch; }
+.fitness-shell .fitness-detail-cards > p { grid-column: 1 / -1; }
+.fitness-shell .fitness-detail-cards > section { align-self: stretch; align-content: start; }
+.fitness-shell .fitness-facts > .card { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 16px; text-align: center; }
+.fitness-shell .fitness-facts dd { margin: 0; }
+.fitness-shell .fitness-facts .equipment-photo { display: grid; justify-items: center; gap: 4px; }
+.fitness-shell .fitness-facts .equipment-photo img { width: 88px; height: 88px; object-fit: contain; }
+.fitness-shell .fitness-facts .equipment-photo small { font-size: 11px; }
+.fitness-shell .fitness-feature-media { min-height: 0; align-content: center; }
+.fitness-shell .fitness-feature-media .exercise-preview { width: 100%; justify-items: center; gap: 12px; }
+.fitness-shell .fitness-feature-media .exercise-media-image { width: min(100%, 480px); height: auto; max-height: 520px; object-fit: contain; }
+.fitness-shell .fitness-feature-media .exercise-media-image { aspect-ratio: 1; }
+.fitness-shell .fitness-feature-media .exercise-preview--wide .exercise-media-image { aspect-ratio: 16 / 9; }
+.fitness-shell .exercise-preview button.text-link { min-height: 44px; padding: 0 20px; border: 1px solid #161616; border-radius: 999px; background: #fff; color: #161616; font: inherit; font-weight: 600; cursor: pointer; }
+.fitness-shell .fitness-info-card ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; }
+@media (max-width: 960px) {
+  .fitness-shell .fitness-detail-grid { grid-template-columns: minmax(0, 1fr); }
+  .fitness-shell .fitness-detail-grid > :is(.fitness-media-column, .fitness-facts), .fitness-shell .fitness-detail-cards > section:first-of-type { grid-column: 1; grid-row: auto; }
+}
+.fitness-detail-cards .guide-column {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+  min-width: 0;
+}
+.fitness-results .exercise-preview {
+  grid-template-rows: auto 64px auto;
+}
+.fitness-results .exercise-preview .exercise-credit {
+  grid-row: 3;
+}
+.fitness-shell .fitness-results .exercise-preview .exercise-media-image {
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+.fitness-results .exercise-preview button.text-link {
+  align-self: center;
+  max-width: 100%;
+}
+
+.fitness-shell .fitness-results:not(.fitness-results-admin) .exercise-row {
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  align-items: start;
+  justify-items: stretch;
+}
+.fitness-results .exercise-row > .difficulty-stars {
+  justify-self: start;
+}
