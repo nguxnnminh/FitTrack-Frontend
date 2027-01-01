@@ -9,6 +9,8 @@ import { ProfilePage } from './pages/profile/ProfilePage.jsx';
 
 import { Home } from './pages/home/Home.jsx';
 import { AccountPage } from './pages/account/AccountPage.jsx';
+import { AdminDashboard } from './pages/admin/AdminDashboard.jsx';
+import { AdminExercises } from './pages/admin/AdminExercises.jsx';
 import { Exercises } from './pages/exercises/Exercises.jsx';
 import './styles/common/style.css';
 import './styles/exercises/exercise-shell.css';
@@ -23,6 +25,8 @@ createRoot(document.getElementById('root')).render(
       <Route path="/" element={<Home />} />
       <Route path="/bai-tap" element={<Exercises />} />
       <Route path="/bai-tap/:id" element={<Exercises />} />
+      <Route path="/quan-tri" element={<AdminDashboard />} />
+      <Route path="/quan-tri/bai-tap" element={<AdminExercises />} />
       <Route path="/tai-khoan" element={<AccountPage />} />
       <Route path="/dang-ky" element={<AuthForm key="register" registering />} />
       <Route path="/dang-nhap" element={<AuthForm key="login" />} />

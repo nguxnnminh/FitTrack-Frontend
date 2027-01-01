@@ -6,4 +6,3 @@ export function SelectField({ name, label, values, value, all = false }) {
     {Object.entries(values).map(([key, text]) => <option key={key} value={key}>{text}</option>)}
   </select></label>;
 }
-

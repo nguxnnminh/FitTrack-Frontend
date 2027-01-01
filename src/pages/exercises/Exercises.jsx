@@ -2,20 +2,21 @@ import { Difficulty, DifficultyField } from '../../components/exercises/Difficul
 import { Toast } from '../../components/common/Toast.jsx';
 import React, { useEffect, useState } from 'react';
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Eye, EyeOff, Pencil, Plus, ShieldCheck } from 'lucide-react';
 import { PageLayout } from '../../components/layout/PageLayout.jsx';
 import { session, submitAuth } from '../../api/auth/auth.js';
 
-import { API } from '../../api/exercises/exercises.js';
+import { API, ADMIN, save } from '../../api/exercises/exercises.js';
 import { useResource } from '../../hooks/exercises/useResource.js';
 import { muscles, equipment, muscleLabel, muscleOptions, equipmentLabel, equipmentOptions, exerciseTitle } from '../../utils/exercises/labels.js';
 import { SelectField } from '../../components/exercises/Editor.jsx';
+import { Editor } from '../../components/admin/ExerciseEditor.jsx';
 import { MuscleMap } from '../../components/exercises/MuscleMap.jsx';
 import { LocalizedExercise } from '../../components/exercises/LocalizedExercise.jsx';
 import { EquipmentPhoto } from '../../components/exercises/EquipmentPhoto.jsx';
 import { ExerciseAnimation } from '../../components/exercises/ExerciseAnimation.jsx';
 
-export function Exercises() {
+export function Exercises({ admin = false }) {
   const [params, setParams] = useSearchParams();
   const { id } = useParams();
   const navigate = useNavigate();
@@ -24,12 +25,12 @@ export function Exercises() {
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
   const [pending, setPending] = useState(false);
-
+  const [editing, setEditing] = useState(null);
   const [mapOpen, setMapOpen] = useState(false);
   const page = Number(params.get('page') || '0');
   const query = params.toString().replace(/(^|&)muscle=([^&]*)/g,
     (_, separator, value) => separator + 'muscle=' + value.replace(/%2F/gi, '/'));
-  const url = id ? API + '/' + id : API + '?' + query;
+  const url = id ? API + '/' + id : (admin ? ADMIN : API) + '?' + query;
   const resource = useResource(url, version);
   useEffect(() => {
     const controller = new AbortController();
@@ -70,13 +71,15 @@ export function Exercises() {
   }
 
   if (resource.error?.status === 401) return <Navigate to="/dang-nhap" replace />;
-  const title = id ? (resource.data ? exerciseTitle(resource.data) : 'Chi tiết bài tập') : 'Danh mục bài tập';
+  if (admin && resource.error?.status === 403) return <Navigate to="/" replace />;
+  const title = admin ? 'Quản lý bài tập' : id ? (resource.data ? exerciseTitle(resource.data) : 'Chi tiết bài tập') : 'Danh mục bài tập';
 
-  return <PageLayout title={title} exerciseShell hideIntro={true} authenticated={Boolean(account)}
+  return <PageLayout title={title} exerciseShell hideIntro={Boolean(id) || !admin} admin={admin} authenticated={Boolean(account)}
     onLogout={() => run(async () => { await submitAuth('logout'); navigate('/dang-nhap', { replace: true }); })}
     logoutPending={pending}>
-    <div className={!id ? "section-stack fitness-library" : "section-stack"}>
-      {!id && <form className="card exercise-form fitness-filters" key={params.toString()} onSubmit={search} onChange={event => {
+    <div className={!id && !admin ? "section-stack fitness-library" : "section-stack"}>
+      {!id && !admin && account?.role === 'ADMIN' && <Link className="admin-return" to="/quan-tri"><ShieldCheck size={16} aria-hidden="true" /><span>Về trang quản trị</span></Link>}
+      {!id && !admin && <form className="card exercise-form fitness-filters" key={params.toString()} onSubmit={search} onChange={event => {
         if (event.target.name !== 'query') event.currentTarget.requestSubmit();
       }}>
         <h1>Tất cả bài tập</h1>
@@ -118,18 +121,31 @@ export function Exercises() {
             <div className="card"><dt>Độ khó</dt><dd><Difficulty value={resource.data.difficulty} /></dd></div>
           </dl>
           <div className="fitness-detail-cards">
-            {/^(gymvisual|gymplan)-/.test(resource.data.animationSlug)
+            {!resource.data.guideCustom && /^(gymvisual|gymplan)-/.test(resource.data.animationSlug)
               ? <LocalizedExercise exercise={resource.data} />
               : <>
                 <section className="card"><h2>Cơ tác động</h2><MuscleMap primary={resource.data.muscle} secondary={resource.data.secondaryMuscles} /><p>Cơ chính: {muscleLabel(resource.data.muscle)}</p><p>Cơ phụ: {resource.data.secondaryMuscles || 'Chưa có dữ liệu'}</p></section>
-                <section className="card"><h2>Kỹ thuật</h2><p>{resource.data.instructions}</p></section>
-                <section className="card fitness-cues"><h2>Lưu ý</h2><p>{resource.data.safety}</p></section>
+                <section className="card"><h2>Cách thực hiện</h2>{resource.data.preparation && <p><strong>Chuẩn bị</strong> · {resource.data.preparation}</p>}<p style={{ whiteSpace: 'pre-line' }}>{resource.data.instructions}</p></section>
+                <section className="card fitness-cues"><h2>Lưu ý</h2><p style={{ whiteSpace: 'pre-line' }}>{resource.data.safety}</p></section>
+                {resource.data.tips && <section className="card"><h2>Mẹo</h2><p style={{ whiteSpace: 'pre-line' }}>{resource.data.tips}</p></section>}
+                {resource.data.description && <section className="card"><h2>Về bài tập này</h2><p>{resource.data.description}</p></section>}
               </>}
           </div>
         </div>}
       </>}
       {!id && resource.data && <>
-        {<aside className="card fitness-muscle-panel" aria-label="Lọc theo nhóm cơ">
+        {admin && <div className="admin-toolbar">
+          <p role="status"><strong>{resource.data.total}</strong> bài tập trong danh mục</p>
+          <button type="button" className="btn-primary" onClick={() => setEditing({})}><Plus size={16} aria-hidden="true" /> Thêm bài tập</button>
+        </div>}
+        {admin && editing && <Editor key={editing.id || 'new'} item={editing} pending={pending}
+          close={() => setEditing(null)} submit={input => run(async () => {
+            await save(editing.id ? ADMIN + '/' + editing.id : ADMIN, editing.id ? 'PUT' : 'POST', input);
+            setEditing(null);
+            setNotice('Đã lưu bài tập.');
+            refresh(version + 1);
+          })} />}
+        {!admin && <aside className="card fitness-muscle-panel" aria-label="Lọc theo nhóm cơ">
           <h2>Nhóm cơ</h2>
           <MuscleMap primary={params.get('muscle')} onPick={selectMuscle} />
           <div className="fitness-muscle-options">
@@ -146,8 +162,33 @@ export function Exercises() {
           </div>
         </aside>}
         <div className="fitness-library-results">
-        <p role="status">{resource.data.total ? resource.data.total + ' bài tập' : 'Không tìm thấy bài tập.'}</p>
-        {<div className="fitness-results">
+        {(!admin || !resource.data.total) && <p role="status">{resource.data.total ? resource.data.total + ' bài tập' : 'Không tìm thấy bài tập.'}</p>}
+        {admin ? <div className="card fitness-admin-table">
+          <table>
+            <thead><tr><th scope="col">Tên</th><th scope="col">Thông tin</th><th scope="col">Trạng thái</th><th scope="col">Thao tác</th></tr></thead>
+            <tbody>{resource.data.items.map(item => <tr key={item.id}>
+              <th scope="row">{exerciseTitle(item)}</th>
+              <td>{muscleLabel(item.muscle)} · {equipmentLabel(item.equipment)} · <Difficulty value={item.difficulty} /></td>
+              <td><span className={item.active ? 'fitness-public-status' : 'fitness-hidden-status'}>{item.active ? 'Đang hiển thị' : 'Đang ẩn'}</span></td>
+              <td><div className="exercise-controls">
+                <button type="button" onClick={() => setEditing(item)}><Pencil size={15} aria-hidden="true" />Sửa</button>
+                {item.active ? <button type="button" disabled={pending} onClick={() => {
+                  if (window.confirm('Vô hiệu hóa bài tập này?')) run(async () => {
+                    await save(ADMIN + '/' + item.id, 'DELETE');
+                    setNotice('Đã ẩn bài tập.');
+                    refresh(version + 1);
+                  });
+                }}><EyeOff size={15} aria-hidden="true" />Ẩn đi</button> : <button type="button" disabled={pending} onClick={() => {
+                  if (window.confirm('Hiển thị lại bài tập này?')) run(async () => {
+                    await save(ADMIN + '/' + item.id + '/reactivate', 'POST');
+                    setNotice('Đã hiển thị lại bài tập.');
+                    refresh(version + 1);
+                  });
+                }}><Eye size={15} aria-hidden="true" />Hiển thị lại</button>}
+              </div></td>
+            </tr>)}</tbody>
+          </table>
+        </div> : <div className="fitness-results">
           {resource.data.items.map(item => <article className="card exercise-row" key={item.id}>
             <h2><Link to={'/bai-tap/' + item.id}>{exerciseTitle(item)}</Link></h2>
             <p>{muscleLabel(item.muscle)} · {equipmentLabel(item.equipment)}</p>

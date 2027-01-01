@@ -10,9 +10,9 @@ const shortcuts = [
 const account = ['/tai-khoan', 'Tài khoản', User];
 const userItems = [['/', 'Trang chủ', Home], ...shortcuts, account];
 const adminItems = [
-  ['/bai-tap', 'Bài tập', Dumbbell],
-  ['/', 'Trang chủ', Home],
-  account,
+  ['/quan-tri', 'Tổng quan quản trị', Settings],
+  ['/quan-tri/bai-tap', 'Quản lý bài tập', Dumbbell],
+  ['/', 'Xem giao diện người dùng', Home],
 ];
 
 export function DashboardMenu({ admin, onLogout, logoutPending }) {
@@ -21,7 +21,7 @@ export function DashboardMenu({ admin, onLogout, logoutPending }) {
   const [open, setOpen] = useState(false);
   useEffect(() => setOpen(false), [pathname]);
   const items = admin ? adminItems : userItems;
-  const primary = ['/', '/bai-tap'];
+  const primary = admin ? ['/quan-tri', '/quan-tri/bai-tap', '/'] : ['/', '/bai-tap'];
   const more = items.filter(([path]) => !primary.includes(path));
   const logout = onLogout && <button type="button" className="nav-pill nav-secondary" disabled={logoutPending} onClick={onLogout}>
     <LogOut size={16} aria-hidden="true" /><span>{logoutPending ? 'Đang thoát…' : 'Đăng xuất'}</span>
@@ -29,7 +29,7 @@ export function DashboardMenu({ admin, onLogout, logoutPending }) {
   return <nav className="app-nav" aria-label="Điều hướng chính" onKeyDown={event => event.key === 'Escape' && setOpen(false)}>
     {items.map(([path, label, Icon]) => (
       <Link key={path} to={path}
-        aria-current={currentPath === path || currentPath.startsWith(path + '/') ? 'page' : undefined}
+        aria-current={currentPath === path || (path !== '/quan-tri' && currentPath.startsWith(path + '/')) ? 'page' : undefined}
         className={'nav-pill' + (Icon === Utensils ? ' food-nav-link' : '') + (primary.includes(path) ? '' : ' nav-secondary')}>
         <Icon size={16} aria-hidden="true" /><span>{label}</span>
       </Link>

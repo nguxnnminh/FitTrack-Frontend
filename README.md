@@ -26,3 +26,5 @@ Chọn nhánh `feature/tra-cuu-bai-tap` ở cả hai repo. Khởi động backen
 ### GIF Gym Visual tùy chọn trên máy cá nhân
 
 Bản clone chạy được ngay bằng video GymPlan, không cần tải GIF. Nếu có bộ tệp được phép sử dụng, đặt các cặp ảnh cùng mã trong `public/gymvisual/`, ví dụ `0178.gif` và `0178.jpg`. Giữ nguyên `vi.json` và khởi động lại Vite để nhận diện tệp. Khi có đủ bộ local, 43 bài dùng GIF, trong đó 28 bài có thêm nút **Xem GIF Gym Visual**. Git bỏ qua GIF và ảnh JPG trong thư mục này. Chỉ dùng bộ tệp đó khi chạy local.
+
+ADMIN đăng nhập vào `/quan-tri`, chọn Quản lý bài tập hoặc Xem giao diện người dùng. GIF và JPG đi kèm chỉ có ở bản local.
