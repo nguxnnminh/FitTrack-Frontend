@@ -1,0 +1,2025 @@
+{
+  "0662": {
+    "target": "Cơ ngực",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai",
+      "Nhóm cơ thân giữa"
+    ],
+    "name": "Chống đẩy",
+    "cues": [
+      "Siết bụng để giữ vai, hông và gót chân trên một đường thẳng.",
+      "Tránh để hông võng xuống khi hạ người."
+    ],
+    "description": "",
+    "steps": [
+      "Chống tay hơi rộng hơn vai, duỗi chân ra sau và khép hai bàn chân.",
+      "Gập khuỷu, hạ ngực sát sàn rồi dừng một nhịp.",
+      "Thở ra, ấn hai tay xuống sàn để đẩy người lên."
+    ],
+    "reference": "https://gymnha.com/exercises/push-up-7e5"
+  },
+  "0025": {
+    "target": "Cơ ngực",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai"
+    ],
+    "name": "Đẩy ngực tạ đòn",
+    "cues": [
+      "Giữ thanh thẳng hàng với cẳng tay.",
+      "Giữ hông sát ghế và duy trì độ cong tự nhiên của lưng dưới."
+    ],
+    "description": "Đây là một trong ba bài thi của môn cử tạ sức mạnh.",
+    "steps": [
+      "Nằm trên ghế phẳng, đặt chân vững, khép và hạ hai bả vai.",
+      "Nắm thanh rộng bằng vai, nhấc khỏi giá và giữ phía trên ngực.",
+      "Hít vào, hạ thanh chậm về giữa ngực, giữ cổ tay thẳng.",
+      "Thở ra, ấn gót chân xuống sàn và đẩy thanh lên."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-bench-press-7z1",
+    "setup": "Tạ đòn và ghế phẳng"
+  },
+  "0289": {
+    "target": "Cơ ngực",
+    "equipment": "Dumbbell, Bench",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai"
+    ],
+    "name": "Đẩy ngực tạ đơn ghế phẳng",
+    "cues": [
+      "Giữ hai quả tạ lên xuống cùng tốc độ."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm trên ghế phẳng, đặt chân phẳng trên sàn, tựa lưng vào ghế và giữ hai tạ trên ngực.",
+      "Hạ tạ chậm về hai bên ngực, giữ cổ tay thẳng trên khuỷu đến khi khuỷu gập 90 độ.",
+      "Dừng một nhịp rồi đẩy tạ lên đến khi tay duỗi thẳng."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-bench-press-84",
+    "setup": "Tạ đơn và ghế phẳng"
+  },
+  "0314": {
+    "target": "Cơ ngực",
+    "equipment": "Dumbbell, Bench",
+    "secondary": [
+      "Cơ vai",
+      "Cơ tay sau"
+    ],
+    "name": "Đẩy ngực tạ đơn ghế dốc",
+    "cues": [
+      "Nếu vai nhấc khỏi ghế, hãy giảm độ dốc hoặc mức tạ."
+    ],
+    "description": "",
+    "steps": [
+      "Tựa lưng vào ghế dốc lên, đặt chân phẳng trên sàn và giữ hai tạ trên ngực.",
+      "Hạ tạ chậm về hai bên ngực trên, giữ cổ tay thẳng trên khuỷu đến khi khuỷu gập 90 độ.",
+      "Dừng một nhịp rồi đẩy tạ lên đến khi tay duỗi thẳng."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-incline-bench-press-6i6",
+    "setup": "Tạ đơn và ghế dốc lên"
+  },
+  "0308": {
+    "target": "Cơ ngực",
+    "equipment": "Dumbbell, Bench",
+    "secondary": [
+      "Cơ vai"
+    ],
+    "name": "Ép ngực với tạ đơn",
+    "cues": [
+      "Giữ lòng bàn tay đối diện nhau và độ cong khuỷu ổn định như khi ôm một quả bóng."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm trên ghế, đưa hai tạ lên trên ngực, lòng bàn tay đối diện nhau.",
+      "Mở tay theo vòng cung, giữ khuỷu hơi cong. Dừng một nhịp khi ngực căng giãn.",
+      "Khép hai tay về giữa ngực theo cùng quỹ đạo."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-fly-7u6",
+    "setup": "Tạ đơn và ghế phẳng"
+  },
+  "0251": {
+    "target": "Cơ ngực",
+    "equipment": "Dip bars",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai"
+    ],
+    "name": "Chống xà kép tập ngực",
+    "cues": [
+      "Nghiêng nhẹ cả thân để tập trung vào ngực.",
+      "Dừng hạ trước khi vai bị kéo căng khó chịu.",
+      "Giữ vai ổn định và tránh đung đưa chân."
+    ],
+    "description": "",
+    "steps": [
+      "Chống tay trên xà kép, hơi nghiêng thân về trước.",
+      "Gập khuỷu, hạ thân đến độ sâu thoải mái.",
+      "Ấn tay xuống và duỗi khuỷu để nâng người."
+    ],
+    "reference": "https://gymnha.com/exercises/chest-dip-8v0"
+  },
+  "0576": {
+    "target": "Cơ ngực",
+    "equipment": "Chest press machine",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai"
+    ],
+    "name": "Đẩy ngực bằng máy",
+    "cues": [
+      "Giữ lưng và vai sát tựa trong suốt lượt tập."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi tựa lưng, chỉnh ghế để tay cầm ngang ngực. Nắm sấp, khuỷu gập 90 độ.",
+      "Thở ra, đẩy tay cầm ra trước, giữ vai sát tựa. Dừng ở cuối tầm.",
+      "Hít vào, thu tay chậm để bánh tạ không va nhau."
+    ],
+    "reference": "https://gymnha.com/exercises/lever-chest-press-0t"
+  },
+  "0301": {
+    "target": "Cơ ngực",
+    "equipment": "Dumbbell, Bench",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai"
+    ],
+    "name": "Đẩy ngực tạ đơn ghế dốc xuống",
+    "cues": [
+      "Kiểm tra chốt giữ chân trước khi nằm."
+    ],
+    "description": "",
+    "steps": [
+      "Cố định chân trên ghế dốc xuống, tựa lưng vào ghế và giữ tạ trên ngực, lòng bàn tay hướng trước.",
+      "Hạ tạ chậm về hai bên ngực, giữ cổ tay thẳng trên khuỷu đến khi khuỷu gập 90 độ.",
+      "Dừng một nhịp rồi đẩy tạ lên đến khi tay duỗi thẳng."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-decline-bench-press-7zn",
+    "setup": "Tạ đơn và ghế dốc xuống"
+  },
+  "0258": {
+    "target": "Cơ ngực",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai",
+      "Nhóm cơ thân giữa"
+    ],
+    "name": "Chống đẩy xoay theo vòng tròn",
+    "cues": [
+      "Siết bụng để hông không rơi xuống.",
+      "Tránh xoắn lưng dưới."
+    ],
+    "description": "",
+    "steps": [
+      "Chống hai tay dưới vai, duỗi chân về sau.",
+      "Gập khuỷu hạ ngực rồi đẩy người lên.",
+      "Khi khuỷu đã duỗi và thân ổn định, bước hai tay sang bên theo cung ngắn quanh mũi chân.",
+      "Chống đẩy ở hướng mới rồi di chuyển trở lại."
+    ]
+  },
+  "3294": {
+    "target": "Cơ ngực",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai",
+      "Nhóm cơ thân giữa"
+    ],
+    "name": "Chống đẩy cung thủ",
+    "cues": [
+      "Chân mở rộng giúp dễ giữ thăng bằng.",
+      "Bắt đầu với khoảng chuyển trọng tâm ngắn.",
+      "Giữ cả hai bàn tay trên sàn. Thu hẹp khoảng cách nếu vai khó chịu."
+    ],
+    "description": "",
+    "steps": [
+      "Chống hai tay rộng hơn vai, duỗi chân ra sau.",
+      "Dồn người sang một tay, gập khuỷu bên đó và duỗi tay còn lại.",
+      "Đẩy về giữa rồi đổi bên."
+    ],
+    "reference": "https://gymnha.com/exercises/archer-push-up-8mu"
+  },
+  "0279": {
+    "target": "Cơ ngực",
+    "equipment": "Bench",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai"
+    ],
+    "name": "Chống đẩy kê cao chân",
+    "cues": [
+      "Dùng bục thấp khi mới tập.",
+      "Hạ ngực và hông đồng thời, tránh để lưng võng.",
+      "Siết bụng và giữ khuỷu sát thân khi hạ ngực."
+    ],
+    "description": "",
+    "steps": [
+      "Đặt chân trên bục chắc chắn, hai tay chống sàn.",
+      "Giữ thân thẳng, gập khuỷu để hạ ngực.",
+      "Ấn hai bàn tay xuống để đẩy người lên."
+    ],
+    "reference": "https://gymnha.com/exercises/decline-push-up-8e8"
+  },
+  "0493": {
+    "target": "Cơ ngực",
+    "equipment": "Plyo box",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai"
+    ],
+    "name": "Chống đẩy kê cao tay",
+    "cues": [
+      "Bục càng cao thì tay càng chịu ít tải. Chọn mặt kê chắc và không trượt."
+    ],
+    "description": "",
+    "steps": [
+      "Chống tay hơi rộng hơn vai lên bục chắc chắn, bước chân ra sau.",
+      "Giữ thân thẳng, gập khuỷu để hạ ngực, dừng một nhịp.",
+      "Ấn hai bàn tay xuống để đẩy người lên."
+    ],
+    "reference": "https://gymnha.com/exercises/incline-push-up-8af"
+  },
+  "0652": {
+    "target": "Cơ xô",
+    "equipment": "Pull-up bar",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo xà đơn",
+    "cues": [
+      "Bắt đầu bằng cách hạ vai xa tai.",
+      "Giữ chân yên để nhận biết khi bạn đang dùng đà.",
+      "Hạ người hết tầm về tư thế treo giữa các lần kéo."
+    ],
+    "description": "Người mới có thể dùng dây hỗ trợ, người tập nâng cao có thể đeo thêm tạ.",
+    "steps": [
+      "Nắm xà rộng bằng vai hoặc hơn một chút, lòng bàn tay hướng ra trước.",
+      "Hạ vai và kéo nhẹ hai bả vai về sau, co gối nếu chân chạm đất.",
+      "Gập khuỷu, kéo thân lên gần xà mà không vung chân.",
+      "Hạ người từ từ về tư thế treo."
+    ],
+    "reference": "https://gymnha.com/exercises/pull-up-6rk"
+  },
+  "1326": {
+    "target": "Cơ xô",
+    "equipment": "Pull-up bar",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo xà tay ngửa",
+    "cues": [
+      "Siết bụng, giữ cổ tay thẳng và tránh rướn cằm để vượt xà."
+    ],
+    "description": "",
+    "steps": [
+      "Nắm xà ngang vai với lòng bàn tay hướng về mình.",
+      "Hạ vai rồi gập khuỷu, kéo ngực về phía xà, dừng một nhịp.",
+      "Hạ người chậm đến khi tay duỗi, tránh đung đưa."
+    ],
+    "reference": "https://gymnha.com/exercises/chin-up-9o8"
+  },
+  "0027": {
+    "target": "Lưng trên",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo tạ đòn cúi người",
+    "cues": [
+      "Giữ nguyên góc nghiêng thân khi kéo.",
+      "Nếu phải bật người lên, hãy giảm tạ."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng vai, nắm sấp hơi rộng hơn vai. Gập nhẹ gối, đẩy hông ra sau, giữ lưng thẳng và ngực mở.",
+      "Kéo khuỷu về sau, đưa tay cầm về gần bụng, dừng một nhịp.",
+      "Duỗi tay từ từ, giữ thân ổn định."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-bent-over-row-7tv"
+  },
+  "0293": {
+    "target": "Lưng trên",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo tạ đơn cúi người",
+    "cues": [
+      "Giữ hai vai ngang nhau, kéo hai khuỷu cùng lúc và tránh xoay thân."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng vai, cầm tạ với lòng bàn tay hướng vào thân. Gập nhẹ gối, nghiêng thân từ hông, siết bụng và giữ lưng thẳng.",
+      "Kéo hai tạ về hai bên thân, đưa khuỷu ra sau, dừng một nhịp.",
+      "Duỗi tay từ từ, giữ thân ổn định."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-bent-over-row-7ai"
+  },
+  "0238": {
+    "target": "Cơ xô",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ tay sau",
+      "Cơ vai sau"
+    ],
+    "name": "Kéo cáp thẳng tay",
+    "cues": [
+      "Giữ góc khuỷu ổn định để động tác xuất phát từ vai."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng trước ròng rọc cao, chân rộng bằng vai, nắm sấp thanh bằng hai tay.",
+      "Giữ tay gần thẳng, kéo thanh theo vòng cung tới đùi rồi dừng một nhịp.",
+      "Đưa thanh trở lại vị trí cao có kiểm soát."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-straight-arm-pulldown-6fc"
+  },
+  "0095": {
+    "target": "Cơ cầu vai",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ vai"
+    ],
+    "name": "Nhún vai tạ đòn",
+    "cues": [
+      "Giữ đầu ở giữa hai vai và tránh xoay vai thành vòng."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng thẳng, chân rộng bằng vai, nắm sấp thanh đòn trước đùi.",
+      "Nhún vai lên cao, giữ tay duỗi và siết cơ thang một nhịp.",
+      "Hạ vai chậm, không xoay vai."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-shrug-7ag"
+  },
+  "0198": {
+    "target": "Cơ xô",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo cáp xuống trước ngực",
+    "cues": [
+      "Tránh ngả người thêm để kéo nốt đoạn cuối."
+    ],
+    "description": "",
+    "steps": [
+      "Chỉnh ghế và đệm giữ đùi, đặt chân phẳng, nắm sấp hơi rộng hơn vai. Giữ lưng thẳng và siết bụng.",
+      "Hạ vai, kéo khuỷu xuống để đưa thanh về gần ngực trên, dừng một nhịp.",
+      "Duỗi tay chậm để trả thanh lên."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-pulldown-64y"
+  },
+  "0861": {
+    "target": "Lưng trên",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo cáp ngồi",
+    "cues": [
+      "Giữ ngực mở, tránh gập lưng để với thêm."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi thẳng, đặt chân phẳng trên bệ, hơi gập gối. Nắm sấp tay cầm và thả lỏng vai.",
+      "Kéo khuỷu về sau, đưa tay cầm về gần bụng, dừng một nhịp.",
+      "Duỗi tay từ từ, giữ thân ổn định."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-seated-row-6x3"
+  },
+  "0688": {
+    "target": "Cơ cầu vai",
+    "equipment": "Pull-up bar",
+    "secondary": [
+      "Cơ xô",
+      "Cơ trám",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo bả vai trên xà",
+    "cues": [
+      "Biên độ chỉ vài centimet. Nếu khuỷu bắt đầu gập, hãy thu ngắn chuyển động."
+    ],
+    "description": "",
+    "steps": [
+      "Treo người trên xà, lòng bàn tay hướng ra xa, khuỷu duỗi.",
+      "Hạ và khép hai bả vai, siết cơ lưng để nâng thân lên một đoạn ngắn. Dừng một nhịp.",
+      "Thả vai có kiểm soát, giữ khuỷu duỗi."
+    ],
+    "reference": "https://gymnha.com/exercises/scapular-pull-up-6sk"
+  },
+  "1429": {
+    "target": "Cơ xô",
+    "equipment": "Pull-up bar",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo xà tay rộng",
+    "cues": [
+      "Chọn khoảng nắm rộng vừa đủ để vai vẫn thoải mái.",
+      "Hướng khuỷu xuống thay vì đá chân.",
+      "Siết bụng và khép hai bả vai trước khi kéo."
+    ],
+    "description": "",
+    "steps": [
+      "Nắm xà rộng hơn vai, lòng bàn tay hướng ra trước.",
+      "Hạ vai rồi gập khuỷu, kéo ngực về phía xà.",
+      "Hạ người chậm đến khi tay duỗi, tránh đung đưa."
+    ],
+    "reference": "https://gymnha.com/exercises/wide-grip-pull-up-f7"
+  },
+  "1327": {
+    "target": "Cơ xô",
+    "equipment": "Pull-up bar",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo xà tay ngửa hẹp",
+    "cues": [
+      "Đặt tay gần nhau ở khoảng cách cổ tay thấy tự nhiên. Giữ khuỷu hướng xuống.",
+      "Giữ cổ tay thẳng và tránh lấy đà từ chân."
+    ],
+    "description": "",
+    "steps": [
+      "Nắm xà hẹp hơn vai, lòng bàn tay hướng về mình.",
+      "Hạ vai rồi gập khuỷu, kéo ngực về phía xà.",
+      "Hạ người chậm đến khi tay duỗi, tránh đung đưa."
+    ],
+    "reference": "https://gymnha.com/exercises/close-grip-chin-up-7xp"
+  },
+  "0627": {
+    "target": "Cơ xô",
+    "equipment": "Pull-up bar",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo xà tay nắm hỗn hợp",
+    "cues": [
+      "Đổi bên nắm sau mỗi hiệp để hai tay luân phiên chịu tải.",
+      "Giữ ngực hướng thẳng.",
+      "Giữ vai cân bằng, tránh vặn thân theo tay nắm ngửa."
+    ],
+    "description": "",
+    "steps": [
+      "Nắm xà với một lòng bàn tay hướng vào và một hướng ra.",
+      "Hạ vai rồi gập khuỷu, kéo ngực về phía xà.",
+      "Hạ người chậm đến khi tay duỗi, tránh đung đưa."
+    ]
+  },
+  "0574": {
+    "target": "Lưng trên",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo tạ đòn một đầu cố định",
+    "cues": [
+      "Ướm khoảng đứng trước khi thêm tạ để bánh tạ không chạm đầu gối.",
+      "Kiểm tra đầu neo và chốt giữ bánh tạ. Tránh giật thân khi kéo."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng hai bên thanh, quay mặt về phía bánh tạ.",
+      "Gập hông, hơi chùng gối và nắm thanh sát bánh tạ bằng hai tay.",
+      "Kéo đầu thanh về phía bụng trên, đưa khuỷu ra sau.",
+      "Hạ thanh từ từ cho đến khi tay duỗi."
+    ],
+    "reference": "https://gymnha.com/exercises/lever-bent-over-row-6p4",
+    "setup": "Tạ đòn cố định một đầu"
+  },
+  "0180": {
+    "target": "Lưng trên",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ tay trước",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo cáp thấp khi ngồi",
+    "cues": [
+      "Tránh ngả lưng ra sau khi kéo."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi thẳng trước máy cáp thấp, đặt chân phẳng trên bệ, hơi gập gối và nắm sấp tay kéo.",
+      "Kéo khuỷu về sau, khép bả vai và đưa tay cầm về bụng. Dừng một nhịp.",
+      "Duỗi tay từ từ, giữ thân ổn định."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-low-seated-row-64g"
+  },
+  "0178": {
+    "target": "Cơ vai",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ cầu vai"
+    ],
+    "name": "Nâng tay ngang với cáp",
+    "cues": [
+      "Đứng ở giữa để lực kéo hai bên cân bằng.",
+      "Giữ khuỷu hơi cong, tránh nhún vai và giật dây."
+    ],
+    "description": "",
+    "steps": [
+      "Dùng tay trái nắm dây bên phải và ngược lại.",
+      "Đặt hai bàn tay trước đùi, giữ thân đứng vững.",
+      "Mở hai tay sang bên đến gần ngang vai.",
+      "Trả hai tay về trước đùi có kiểm soát."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-lateral-raise-8g3"
+  },
+  "0219": {
+    "target": "Cơ vai",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ tay sau",
+      "Lưng trên"
+    ],
+    "name": "Đẩy vai với cáp",
+    "cues": [
+      "Giữ hai tay cầm ngang nhau, xương sườn không nhô lên khi tay vượt đầu."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng vai, nắm sấp tay cầm ngang vai, gập khuỷu hướng ra ngoài.",
+      "Đẩy hai tay qua đầu đến khi duỗi thẳng, tránh ưỡn lưng. Dừng một nhịp.",
+      "Hạ tay có kiểm soát về ngang vai."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-shoulder-press-6fj"
+  },
+  "0334": {
+    "target": "Cơ vai",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ cầu vai"
+    ],
+    "name": "Nâng tạ đơn sang ngang",
+    "cues": [
+      "Dẫn động tác bằng khuỷu, giữ vai xa tai.",
+      "Hạ chậm hơn khi nâng để tránh vung tạ.",
+      "Giữ khuỷu hơi gập và dừng khi cánh tay song song với sàn."
+    ],
+    "description": "Bài tập tập trung vào bó giữa cơ delta.",
+    "steps": [
+      "Đứng thẳng, mỗi tay cầm một tạ đơn bên đùi.",
+      "Giữ khuỷu hơi cong, nâng tay sang bên đến ngang vai.",
+      "Hạ tay chậm theo cùng quỹ đạo."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-lateral-raise-6iq"
+  },
+  "3237": {
+    "target": "Cơ vai",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ cầu vai",
+      "Lưng trên"
+    ],
+    "name": "Nâng tay ngang với tạ landmine",
+    "cues": [
+      "Đứng đủ xa để đầu thanh đi tự do theo cung tròn.",
+      "Giữ hông hướng trước.",
+      "Hơi chùng gối, tránh xoay thân theo thanh."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng cạnh đầu tự do của thanh đòn có đầu kia cố định, cầm bằng một tay.",
+      "Nâng đầu thanh theo cung chéo sang bên.",
+      "Hạ chậm rồi đổi bên."
+    ],
+    "reference": "https://gymnha.com/exercises/landmine-lateral-raise-8l9",
+    "setup": "Tạ đòn cố định một đầu"
+  },
+  "0380": {
+    "target": "Cơ vai",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ cầu vai",
+      "Cơ trám"
+    ],
+    "name": "Nâng tạ tập vai sau",
+    "cues": [
+      "Giữ thân nghiêng ổn định, đưa khuỷu sang hai bên thay vì kéo về hông."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng vai, hơi gập gối, cầm tạ với lòng bàn tay hướng vào thân. Gập hông, giữ lưng thẳng và siết bụng.",
+      "Giữ khuỷu hơi cong, nâng tay sang bên đến ngang vai, dừng một nhịp.",
+      "Hạ tay chậm theo cùng quỹ đạo."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-rear-lateral-raise-6ja"
+  },
+  "0091": {
+    "target": "Cơ vai",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ tay sau",
+      "Lưng trên"
+    ],
+    "name": "Đẩy tạ đòn qua đầu khi ngồi",
+    "cues": [
+      "Giữ cẳng tay gần thẳng đứng. Thu cằm nhẹ để thanh đi qua mặt."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi thẳng, đặt chân phẳng trên sàn, nắm sấp thanh trước vai hơi rộng hơn vai.",
+      "Đẩy hai tay qua đầu đến khi duỗi thẳng, tránh ưỡn lưng. Dừng một nhịp.",
+      "Hạ tay có kiểm soát về ngang vai."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-seated-overhead-press-7dv",
+    "setup": "Tạ đòn và ghế tập"
+  },
+  "0396": {
+    "target": "Cơ vai",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ cầu vai",
+      "Lưng trên"
+    ],
+    "name": "Nâng tạ ngang khi ngồi",
+    "cues": [
+      "Ngồi vững trên ghế, không đẩy chân để lấy đà.",
+      "Dừng nâng khi vai bắt đầu nhún."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi thẳng, đặt chân phẳng, siết bụng và giữ tạ cạnh đùi.",
+      "Giữ khuỷu hơi cong, nâng tay sang bên đến ngang vai, dừng một nhịp.",
+      "Hạ tay chậm theo cùng quỹ đạo."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-seated-lateral-raise-7tp",
+    "setup": "Tạ đơn và ghế tập"
+  },
+  "0148": {
+    "target": "Cơ vai",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ tay sau",
+      "Lưng trên"
+    ],
+    "name": "Đẩy vai cáp luân phiên",
+    "cues": [
+      "Giữ tay chờ ổn định ngang vai.",
+      "Tránh nghiêng thân theo bên đang đẩy.",
+      "Giữ hông và vai ngang nhau, tránh ngả lưng."
+    ],
+    "description": "",
+    "steps": [
+      "Đưa hai tay cầm cáp lên ngang vai, giữ thân vững.",
+      "Đẩy một tay lên trên đầu, giữ tay kia ngang vai.",
+      "Hạ tay xuống rồi đổi bên."
+    ]
+  },
+  "0405": {
+    "target": "Cơ vai",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ tay sau",
+      "Lưng trên"
+    ],
+    "name": "Đẩy vai tạ đơn khi ngồi",
+    "cues": [
+      "Giữ thân thẳng khi nâng tạ.",
+      "Nếu cần nghiêng người để đẩy hết tầm, hãy giảm khối lượng tạ."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi thẳng trên ghế, đặt chân vững và đưa hai tạ đơn lên ngang vai.",
+      "Đẩy hai tay lên trên đầu, tránh ưỡn lưng.",
+      "Hạ tay có kiểm soát về ngang vai."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-seated-shoulder-press-7tq",
+    "setup": "Tạ đơn và ghế tập"
+  },
+  "0215": {
+    "target": "Cơ vai",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ cầu vai",
+      "Cơ trám"
+    ],
+    "name": "Nâng cáp tập vai sau khi ngồi",
+    "cues": [
+      "Giữ thân cúi ổn định khi hai tay mở ra.",
+      "Để cáp trở về chậm và đều.",
+      "Tránh dùng đà khi mở tay."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi giữa hai ròng rọc thấp, nghiêng người và nắm chéo hai dây.",
+      "Mở hai tay sang hai bên, hướng khuỷu ra sau.",
+      "Hạ tay chậm theo cùng quỹ đạo."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-seated-rear-lateral-raise-6ff",
+    "setup": "Máy cáp và ghế tập"
+  },
+  "0311": {
+    "target": "Cơ vai",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ cầu vai",
+      "Nhóm cơ chóp xoay"
+    ],
+    "name": "Nâng tạ theo mặt phẳng bả vai",
+    "cues": [
+      "Giữ ngón cái hướng lên như đang cầm lon nước.",
+      "Nâng tay hơi chếch trước thân.",
+      "Giữ cổ tay thẳng, khuỷu hơi cong và tránh nhún vai."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng cầm hai tạ đơn, ngón cái hướng lên.",
+      "Nâng tay chếch về trước đến ngang vai, giữ ngón cái hướng lên.",
+      "Hạ tay chậm theo cùng quỹ đạo."
+    ]
+  },
+  "0426": {
+    "target": "Cơ vai",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ tay sau",
+      "Lưng trên"
+    ],
+    "name": "Đẩy tạ đơn qua đầu khi đứng",
+    "cues": [
+      "Siết bụng và mông để giữ thân thẳng.",
+      "Tránh dùng lực bật từ gối."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng vai, giữ tạ ngang vai, lòng bàn tay hướng trước.",
+      "Đẩy hai tay qua đầu đến khi duỗi thẳng, tránh ưỡn lưng. Dừng một nhịp.",
+      "Hạ tay có kiểm soát về ngang vai."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-standing-overhead-press-7xn"
+  },
+  "0814": {
+    "target": "Cơ tay sau",
+    "equipment": "Dip bars",
+    "secondary": [
+      "Cơ ngực",
+      "Cơ vai"
+    ],
+    "name": "Chống xà kép tập tay sau",
+    "cues": [
+      "Để chân dưới hông và giữ thân gần thẳng đứng.",
+      "Hướng khuỷu ra sau, giữ vai xa tai và hạ trong tầm thoải mái."
+    ],
+    "description": "",
+    "steps": [
+      "Nắm hai thanh song song và chống cơ thể lên bằng hai tay.",
+      "Co gối nhẹ để bàn chân rời sàn.",
+      "Gập khuỷu, hạ thân giữa hai thanh xà.",
+      "Ấn hai tay xuống xà, duỗi khuỷu để nâng thân."
+    ],
+    "reference": "https://gymnha.com/exercises/triceps-dip-2f"
+  },
+  "0201": {
+    "target": "Cơ tay sau",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ cẳng tay"
+    ],
+    "name": "Duỗi tay sau với cáp",
+    "cues": [
+      "Giữ cánh tay trên cố định, tránh dùng trọng lượng cơ thể ép thanh xuống."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng trước cáp cao, chân rộng bằng vai, hơi gập gối. Nắm sấp thanh rộng bằng vai, giữ khuỷu sát sườn.",
+      "Thở ra, duỗi hết tay để đẩy thanh xuống đùi. Dừng một nhịp.",
+      "Hít vào, gập khuỷu từ từ, giữ cánh tay trên cố định."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-pushdown-7z9"
+  },
+  "0816": {
+    "target": "Cơ tay sau",
+    "equipment": "Smith machine",
+    "secondary": [
+      "Cơ vai"
+    ],
+    "name": "Duỗi tay sau trên thanh cố định",
+    "cues": [
+      "Đặt thanh cao hơn để giảm lực lên tay khi mới tập.",
+      "Giữ đầu, hông và gót chân thẳng hàng."
+    ],
+    "description": "",
+    "steps": [
+      "Khóa thanh ngang ở độ cao phù hợp và kiểm tra độ chắc chắn.",
+      "Nắm thanh rộng ngang vai, bước chân lùi để thân nghiêng.",
+      "Gập khuỷu để trán tiến gần thanh, tránh chạm đầu vào thanh.",
+      "Duỗi khuỷu để đẩy thân về vị trí đầu."
+    ],
+    "setup": "Thanh ngang khóa cố định"
+  },
+  "0140": {
+    "target": "Cơ tay trước",
+    "equipment": "Pull-up bar",
+    "secondary": [
+      "Cơ xô",
+      "Cơ cẳng tay"
+    ],
+    "name": "Kéo xà nhấn vào tay trước",
+    "cues": [
+      "Giữ thân ổn định, tránh vung chân.",
+      "Dừng hiệp nếu phải đung đưa để lên xà."
+    ],
+    "description": "",
+    "steps": [
+      "Nắm phần giữa xà với hai tay hẹp hơn vai.",
+      "Giữ vai xa tai và kéo thân lên bằng cách gập khuỷu.",
+      "Hạ chậm đến khi hai tay duỗi."
+    ]
+  },
+  "0283": {
+    "target": "Cơ tay sau",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ ngực",
+      "Cơ vai"
+    ],
+    "name": "Chống đẩy kim cương",
+    "cues": [
+      "Nếu cổ tay khó chịu, tách hai bàn tay ra một chút.",
+      "Giữ khuỷu gần thân.",
+      "Siết bụng và mông, dừng một nhịp ở điểm thấp nhất."
+    ],
+    "description": "",
+    "steps": [
+      "Chống tay sao cho ngón cái và ngón trỏ tạo hình thoi dưới ngực.",
+      "Giữ thân thẳng, gập khuỷu để hạ ngực.",
+      "Ấn hai bàn tay xuống để đẩy người lên."
+    ],
+    "reference": "https://gymnha.com/exercises/diamond-push-up-86g"
+  },
+  "0031": {
+    "target": "Cơ tay trước",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ cẳng tay"
+    ],
+    "name": "Cuốn tạ đòn",
+    "cues": [
+      "Tựa lưng gần một bức tường để nhận ra lúc mình ngả người lấy đà."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng thẳng, chân rộng bằng vai, nắm ngửa thanh đòn.",
+      "Thở ra, cuốn tạ về vai, giữ khuỷu cạnh thân và siết cơ ở đỉnh. Dừng một nhịp.",
+      "Hít vào, hạ tạ chậm, không lấy đà bằng thân."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-curl-8ud"
+  },
+  "1723": {
+    "target": "Cơ tay sau",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ cẳng tay"
+    ],
+    "name": "Duỗi tay sau với cáp một tay",
+    "cues": [
+      "Giữ vai hai bên ngang nhau.",
+      "Cánh tay trên ở yên khi cẳng tay di chuyển.",
+      "Giữ cổ tay thẳng, tránh xoay vai để ép tay cầm xuống."
+    ],
+    "description": "",
+    "steps": [
+      "Một tay nắm cáp cao, khuỷu sát thân.",
+      "Duỗi khuỷu, đẩy tay cầm xuống gần đùi.",
+      "Gập khuỷu từ từ, giữ cánh tay trên cố định."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-one-arm-tricep-pushdown-7ga"
+  },
+  "0259": {
+    "target": "Cơ tay sau",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ ngực",
+      "Cơ vai"
+    ],
+    "name": "Chống đẩy tay hẹp",
+    "cues": [
+      "Đặt tay hẹp vừa phải để cổ tay thoải mái.",
+      "Giữ ngực và hông lên cùng lúc.",
+      "Siết bụng để giữ thân thẳng khi hạ ngực."
+    ],
+    "description": "",
+    "steps": [
+      "Chống hai tay hẹp hơn vai, giữ khuỷu gần thân.",
+      "Giữ thân thẳng, gập khuỷu để hạ ngực.",
+      "Ấn hai bàn tay xuống để đẩy người lên."
+    ],
+    "reference": "https://gymnha.com/exercises/close-grip-push-up-80"
+  },
+  "0815": {
+    "target": "Cơ tay sau",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ ngực",
+      "Cơ vai"
+    ],
+    "name": "Chống tay sau trên sàn",
+    "cues": [
+      "Giữ hông gần bàn tay để giảm lực kéo lên vai.",
+      "Hạ trong biên độ ngắn.",
+      "Giữ chân vững, gập khuỷu về phía sau."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi gập gối, chống tay ra sau và nhấc hông khỏi sàn.",
+      "Gập khuỷu, hạ thân đến độ sâu thoải mái.",
+      "Ấn tay xuống và duỗi khuỷu để nâng người."
+    ],
+    "reference": "https://gymnha.com/exercises/triceps-dips-floor-6vd"
+  },
+  "1644": {
+    "target": "Cơ tay trước",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ cẳng tay"
+    ],
+    "name": "Cuốn cáp trong tư thế squat",
+    "cues": [
+      "Ổn định tư thế ngồi trước khi kéo.",
+      "Nếu gót chân nhấc lên, hãy giảm tải.",
+      "Giữ cánh tay trên ổn định, tránh đứng lên để kéo cáp."
+    ],
+    "description": "",
+    "steps": [
+      "Nắm tay cầm cáp thấp, ngồi xổm và tựa khuỷu vào đùi.",
+      "Gập khuỷu kéo tay cầm về phía vai.",
+      "Duỗi tay từ từ, giữ nguyên tư thế."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-squatting-curl-7f5"
+  },
+  "0294": {
+    "target": "Cơ tay trước",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ cẳng tay"
+    ],
+    "name": "Cuốn tạ đơn",
+    "cues": [
+      "Tránh lấy đà từ vai hoặc lưng dưới."
+    ],
+    "description": "Tập từng tay giúp nhận biết chênh lệch sức mạnh giữa hai bên.",
+    "steps": [
+      "Đứng thẳng, giữ hai tạ bên thân.",
+      "Giữ khuỷu sát sườn, xoay lòng bàn tay lên khi cuốn tạ và siết cơ ở đỉnh.",
+      "Hạ hai tạ chậm cùng tốc độ."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-biceps-curl-7aj"
+  },
+  "0313": {
+    "target": "Cơ tay trước",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ cẳng tay"
+    ],
+    "name": "Cuốn tạ búa",
+    "cues": [
+      "Giữ hai lòng bàn tay hướng vào nhau suốt lượt tập.",
+      "Tránh bẻ cổ tay về sau.",
+      "Giữ thân yên, tránh đưa khuỷu ra trước."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng thẳng, giữ hai tạ dọc hai bên đùi.",
+      "Gập một khuỷu nâng tạ trong khi tay kia hạ xuống.",
+      "Hạ tạ và đổi tay liên tục, giữ cổ tay thẳng."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-hammer-curl-7ts"
+  },
+  "0447": {
+    "target": "Cơ tay trước",
+    "equipment": "EZ bar",
+    "secondary": [
+      "Cơ cẳng tay"
+    ],
+    "name": "Cuốn thanh EZ",
+    "cues": [
+      "Chọn đoạn cong giúp cổ tay thẳng. Tránh đưa khuỷu ra trước."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng vai, nắm phần cong của thanh EZ, giữ khuỷu sát thân.",
+      "Thở ra, cuốn tạ về vai, giữ khuỷu cạnh thân và siết cơ ở đỉnh. Dừng một nhịp.",
+      "Hít vào, hạ tạ chậm, không lấy đà bằng thân."
+    ],
+    "reference": "https://gymnha.com/exercises/ez-barbell-curl-7tr"
+  },
+  "0052": {
+    "target": "Cơ tay sau",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ ngực",
+      "Cơ vai"
+    ],
+    "name": "Đẩy tạ đòn kiểu JM",
+    "cues": [
+      "Tập thử với thanh nhẹ và đặt chốt an toàn.",
+      "Kiểm soát đường đi của thanh khi gần mặt."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm ghế phẳng, nắm thanh đòn hẹp và giữ trên ngực.",
+      "Gập khuỷu để hạ thanh về phía ngực trên, giữ thanh cách mặt.",
+      "Duỗi khuỷu đưa thanh trở lên."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-jm-bench-press-60w",
+    "setup": "Tạ đòn và ghế phẳng"
+  },
+  "0054": {
+    "target": "Cơ mông",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Chùng chân với tạ đòn",
+    "cues": [
+      "Để hai bàn chân cách nhau theo chiều ngang như hai đường ray.",
+      "Giữ thanh cân bằng trên lưng."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng vai, giữ thanh trên lưng trên rồi bước một chân tới trước.",
+      "Giữ lưng thẳng, mở ngực và gập hai gối đến khi đùi trước song song với sàn.",
+      "Đạp qua gót chân trước để trở về rồi đổi chân."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-lunge-60y"
+  },
+  "0336": {
+    "target": "Cơ mông",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Chùng chân với tạ đơn",
+    "cues": [
+      "Giữ tạ sát thân, tránh vung tay khi bước."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng vai, cầm tạ sát thân rồi bước một chân tới trước.",
+      "Giữ lưng thẳng, mở ngực và gập hai gối.",
+      "Đạp qua gót chân trước để trở về rồi đổi chân."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-lunge-7t7"
+  },
+  "0413": {
+    "target": "Cơ mông",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Squat với tạ đơn",
+    "cues": [
+      "Giữ gối theo hướng mũi chân và gót chạm sàn."
+    ],
+    "description": "",
+    "steps": [
+      "Cầm hai tạ đơn hai bên thân, đứng hai chân rộng bằng vai.",
+      "Siết bụng, mở ngực, đẩy hông ra sau và gập gối.",
+      "Hạ đến khi đùi song song với sàn hoặc tới độ sâu thoải mái. Dừng một nhịp.",
+      "Đạp cả bàn chân xuống để đứng lên."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-squat-7t9"
+  },
+  "0032": {
+    "target": "Cơ mông",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ đùi sau",
+      "Lưng dưới"
+    ],
+    "name": "Nâng tạ đòn từ sàn",
+    "cues": [
+      "Giữ thanh sát chân và tránh ngả lưng ra sau khi đứng thẳng."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng để thanh đòn ở trên giữa bàn chân. Gập hông và gối, nắm thanh ngay ngoài hai chân.",
+      "Siết bụng, giữ cột sống trung lập và kéo căng tay trước khi nhấc tạ.",
+      "Đẩy chân xuống sàn, duỗi gối và hông để đứng thẳng, đưa thanh sát chân.",
+      "Đạp chân xuống sàn, giữ thanh sát cẳng chân, duỗi gối và hông rồi siết mông khi đứng thẳng."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-deadlift-7sd"
+  },
+  "0300": {
+    "target": "Cơ đùi sau",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ mông",
+      "Lưng dưới"
+    ],
+    "name": "Nâng tạ đơn từ thấp",
+    "cues": [
+      "Để hai quả tạ trượt sát chân.",
+      "Dừng hạ trước khi lưng bắt đầu tròn.",
+      "Giữ lưng trung lập và tay duỗi, tránh cuốn khuỷu."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng giữ hai tạ trước đùi.",
+      "Đẩy hông ra sau, gập gối và hạ tạ sát chân.",
+      "Ấn bàn chân xuống sàn, duỗi hông và gối để đứng lên."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-deadlift-7ak"
+  },
+  "0514": {
+    "target": "Cơ mông",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Squat bật nhảy",
+    "cues": [
+      "Gập gối để giảm chấn và lấy lại thăng bằng trước lần bật tiếp theo."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng chân rộng bằng vai, thả lỏng tay.",
+      "Siết bụng, gập hông và gối cùng lúc.",
+      "Hạ hông để lấy đà.",
+      "Bật lên, đưa tay ra trước để giữ thăng bằng. Tiếp đất nhẹ bằng phần trước bàn chân và gập gối giảm chấn."
+    ],
+    "reference": "https://gymnha.com/exercises/jump-squat-7xh"
+  },
+  "0042": {
+    "target": "Cơ đùi trước",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ mông",
+      "Cơ đùi sau",
+      "Cơ thân giữa"
+    ],
+    "name": "Squat tạ đòn trước",
+    "cues": [
+      "Giữ khuỷu cao để thanh tựa trên vai trước, tránh dồn tải vào cổ tay.",
+      "Giữ gối theo hướng mũi chân."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng vai, mũi chân hơi hướng ra ngoài. Đặt thanh trước vai và nâng khuỷu.",
+      "Siết bụng, mở ngực, đẩy hông ra sau và gập gối.",
+      "Hạ đến khi đùi song song với sàn hoặc tới độ sâu thoải mái. Dừng một nhịp.",
+      "Đạp cả bàn chân xuống để đứng lên."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-front-squat-7ab"
+  },
+  "1489": {
+    "target": "Cơ đùi trước",
+    "equipment": "Bench",
+    "secondary": [
+      "Cơ bắp chân",
+      "Cơ mông"
+    ],
+    "name": "Squat nhấn đùi trước",
+    "cues": [
+      "Dùng điểm tựa để kiểm soát độ ngả.",
+      "Bắt đầu với biên độ ngắn và dừng nếu đau gối.",
+      "Giữ hông duỗi và tránh ép gối quá tầm thoải mái."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng cạnh điểm tựa chắc chắn, vịn nhẹ để giữ thăng bằng.",
+      "Nhón gót, đưa gối về trước và ngả thân cùng đùi ra sau trong tầm thoải mái.",
+      "Duỗi gối để trở lại tư thế đứng."
+    ],
+    "reference": "https://gymnha.com/exercises/sissy-squat-71s",
+    "setup": "Ghế tập làm điểm tựa"
+  },
+  "2368": {
+    "target": "Cơ đùi trước",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ mông",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Squat tách chân",
+    "cues": [
+      "Đánh dấu vị trí hai chân để giữ khoảng bước cố định.",
+      "Hạ hông theo phương thẳng đứng.",
+      "Nâng gót sau, giữ gối trước theo hướng mũi chân."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng chân trước chân sau, giữ hai bàn chân cố định.",
+      "Gập hai gối, hạ hông với bàn chân trước đặt vững.",
+      "Duỗi gối đứng lên tại chỗ, hết hiệp thì đổi bên."
+    ],
+    "reference": "https://gymnha.com/exercises/split-squats-7x1"
+  },
+  "0585": {
+    "target": "Cơ đùi trước",
+    "equipment": "Machine",
+    "secondary": [
+      "Cơ đùi sau"
+    ],
+    "name": "Duỗi gối bằng máy",
+    "cues": [
+      "Tránh đá bật đệm lên."
+    ],
+    "description": "",
+    "steps": [
+      "Chỉnh ghế và tựa lưng, đặt trục xoay ngang gối, đệm trước cổ chân. Nắm tay cầm để giữ ổn định.",
+      "Duỗi gối để nâng đệm lên, dừng một nhịp.",
+      "Gập gối từ từ để hạ đệm."
+    ],
+    "reference": "https://gymnha.com/exercises/lever-leg-extension-7u9",
+    "setup": "Máy duỗi chân"
+  },
+  "1476": {
+    "target": "Cơ mông",
+    "equipment": "Plyo box",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Chùng chân kê chân sau lên bục",
+    "cues": [
+      "Chọn bục thấp để dễ giữ thăng bằng trước khi tăng độ sâu.",
+      "Giữ gối trước theo hướng mũi chân, tránh bật bằng chân sau."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng quay lưng về phía bục, đặt mu bàn chân sau lên bục.",
+      "Giữ bàn chân trước vững, gập gối và hạ hông.",
+      "Đạp qua chân trước để đứng lên rồi đổi bên sau mỗi hiệp."
+    ]
+  },
+  "1460": {
+    "target": "Cơ mông",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Chùng chân bước tới",
+    "cues": [
+      "Bước đủ rộng sang hai bên để không mất thăng bằng.",
+      "Ổn định chân trước rồi mới bước tiếp.",
+      "Giữ gối trước thẳng hàng với cổ chân và bước đều."
+    ],
+    "description": "",
+    "steps": [
+      "Bước dài về phía trước, giữ thân thẳng.",
+      "Gập hai gối, hạ hông với bàn chân trước đặt vững.",
+      "Đứng lên và bước chân sau vượt lên trước để tiếp tục."
+    ],
+    "reference": "https://gymnha.com/exercises/walking-lunge-fm"
+  },
+  "0157": {
+    "target": "Cơ mông",
+    "equipment": "Cable",
+    "secondary": [
+      "Cơ đùi sau",
+      "Cơ đùi trước",
+      "Lưng dưới"
+    ],
+    "name": "Nâng tạ với cáp thấp",
+    "cues": [
+      "Chỉnh hai bên cùng mức tải để thân không bị kéo lệch.",
+      "Giữ lưng ổn định và tay dọc thân."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng giữa hai ròng rọc thấp, gập hông và gối để nắm hai tay cầm.",
+      "Giữ tay duỗi, đạp chân xuống sàn để đứng lên.",
+      "Đẩy hông ra sau, gập gối để hạ tay cầm về gần sàn."
+    ],
+    "reference": "https://gymnha.com/exercises/cable-deadlift-63t"
+  },
+  "0114": {
+    "target": "Cơ mông",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Bước lên bục với tạ đòn",
+    "cues": [
+      "Chọn bục đủ thấp để đặt cả bàn chân lên. Tránh bật bằng chân dưới."
+    ],
+    "description": "",
+    "steps": [
+      "Đặt thanh đòn trên lưng trên, đứng trước bục chắc chắn.",
+      "Đặt trọn bàn chân lên bục, đạp qua gót, duỗi hông và gối rồi dừng một nhịp.",
+      "Bước xuống chậm rồi đổi chân dẫn."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-step-up-7aa",
+    "setup": "Tạ đòn và bục tập"
+  },
+  "0586": {
+    "target": "Cơ đùi sau",
+    "equipment": "Machine",
+    "secondary": [
+      "Cơ bắp chân"
+    ],
+    "name": "Nằm gập gối bằng máy",
+    "cues": [
+      "Giữ thân trên yên và hông sát đệm. Giảm tải nếu hông nhấc lên."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm sấp, chỉnh trục máy ngang khớp gối và đặt đệm phía sau cổ chân.",
+      "Nắm tay cầm để giữ hông sát ghế.",
+      "Thở ra, gập gối kéo gót về mông, siết đùi sau và dừng một nhịp.",
+      "Hít vào, hạ đệm chậm đến khi chân gần duỗi thẳng."
+    ],
+    "reference": "https://gymnha.com/exercises/lever-lying-leg-curl-7t2",
+    "setup": "Máy gập chân nằm"
+  },
+  "0431": {
+    "target": "Cơ mông",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Bước lên bục với tạ đơn",
+    "cues": [
+      "Để tạ đứng yên cạnh đùi. Kiểm soát chân trụ cả khi bước xuống bục."
+    ],
+    "description": "",
+    "steps": [
+      "Cầm hai tạ đơn hai bên thân và đứng trước bục.",
+      "Đặt cả bàn chân phải lên bục, đạp qua gót để duỗi chân phải. Đưa chân trái lên và đứng thẳng.",
+      "Bước xuống bằng chân trái rồi chân phải. Đổi bên sau đủ số lần."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-step-up-7t0",
+    "setup": "Tạ đơn và bục tập"
+  },
+  "0043": {
+    "target": "Cơ mông",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân",
+      "Nhóm cơ thân giữa"
+    ],
+    "name": "Squat sâu với tạ đòn",
+    "cues": [
+      "Đặt thanh trên cơ thang trên hoặc vai sau, tránh tì vào cổ.",
+      "Chỉ xuống sâu khi bàn chân và thân vẫn ổn định."
+    ],
+    "description": "",
+    "steps": [
+      "Bước vào dưới thanh đòn, đặt thanh trên phần cơ lưng trên và nắm chắc hai bên.",
+      "Duỗi chân nhấc thanh khỏi giá, lùi một đến hai bước và đặt chân rộng khoảng vai.",
+      "Hít vào, siết bụng rồi gập hông và gối. Hạ sâu trong tầm kiểm soát, để gối theo hướng mũi chân.",
+      "Hạ hông đến khi đùi xuống dưới mức song song với sàn nếu vẫn kiểm soát được tư thế. Giữ gối theo hướng mũi chân."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-full-squat-70d"
+  },
+  "3013": {
+    "target": "Cơ mông",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ đùi sau",
+      "Nhóm cơ thân giữa"
+    ],
+    "name": "Nâng hông trên sàn",
+    "cues": [
+      "Dùng biên độ thấp như hình, giữ hai gối song song và không ưỡn lưng để nâng cao hơn.",
+      "Ấn đều hai bàn chân và giữ lưng trên tựa sàn."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm ngửa, gập gối, đặt bàn chân trên sàn.",
+      "Siết mông để nhấc hông nhẹ khỏi sàn.",
+      "Hạ hông nhẹ nhàng xuống sàn."
+    ],
+    "reference": "https://gymnha.com/exercises/glute-bridge-two-legs-on-floor-7a7"
+  },
+  "0605": {
+    "target": "Cơ bắp chân",
+    "equipment": "Machine",
+    "secondary": [
+      "Cơ dép",
+      "Cơ ổn định cổ chân"
+    ],
+    "name": "Nhón gót đứng bằng máy",
+    "cues": [
+      "Giữ gối ổn định, chỉ chuyển động ở cổ chân."
+    ],
+    "description": "",
+    "steps": [
+      "Chỉnh máy theo chiều cao, đặt vai dưới đệm, phần trước bàn chân lên bệ rộng bằng vai và nắm tay cầm.",
+      "Ấn phần trước bàn chân xuống để nâng gót, dừng một nhịp.",
+      "Hạ gót chậm, không nhún bật."
+    ],
+    "reference": "https://gymnha.com/exercises/lever-standing-calf-raise-7sa",
+    "setup": "Máy nhón gót đứng"
+  },
+  "1370": {
+    "target": "Cơ bắp chân",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ dép",
+      "Nhóm cơ ổn định cổ chân"
+    ],
+    "name": "Nhón gót đứng cầm tạ đòn",
+    "cues": [
+      "Tập gần giá đỡ, giữ thanh cân bằng.",
+      "Hạ gót nhẹ chạm sàn trước lần nhón tiếp.",
+      "Tránh lật bàn chân sang bên hoặc bật gối."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng trên sàn phẳng, giữ thanh đòn trên lưng trên.",
+      "Ấn phần trước bàn chân xuống để nâng gót.",
+      "Hạ gót chậm, không nhún bật."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-standing-calf-raise-790"
+  },
+  "1387": {
+    "target": "Cơ bắp chân",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ dép",
+      "Nhóm cơ ổn định cổ chân"
+    ],
+    "name": "Nhón gót một chân trên sàn",
+    "cues": [
+      "Vịn nhẹ để giữ thăng bằng, tránh lật cổ chân ra ngoài."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng hông, vịn điểm tựa chắc chắn rồi nhấc một chân.",
+      "Ấn phần trước bàn chân xuống để nâng gót, dừng một nhịp.",
+      "Hạ gót chậm rồi đổi chân sau đủ số lần."
+    ],
+    "reference": "https://gymnha.com/exercises/one-leg-floor-calf-raise-7eg"
+  },
+  "0088": {
+    "target": "Cơ bắp chân",
+    "equipment": "Barbell & rack",
+    "secondary": [
+      "Cơ dép",
+      "Nhóm cơ ổn định cổ chân"
+    ],
+    "name": "Nhón gót ngồi với tạ đòn",
+    "cues": [
+      "Tránh tì thanh trực tiếp lên khớp gối. Nhấc hai gót đều nhau."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi thẳng, siết bụng, đặt thanh trên đệm ở đùi gần gối và giữ chắc bằng hai tay.",
+      "Ấn phần trước bàn chân xuống để nâng gót, dừng một nhịp.",
+      "Hạ gót chậm, không nhún bật."
+    ],
+    "reference": "https://gymnha.com/exercises/barbell-seated-calf-raise-61w",
+    "setup": "Tạ đòn và ghế tập"
+  },
+  "0417": {
+    "target": "Cơ bắp chân",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ dép",
+      "Nhóm cơ ổn định cổ chân"
+    ],
+    "name": "Nhón gót đứng với tạ đơn",
+    "cues": [
+      "Giữ hai tạ sát thân.",
+      "Dồn lực đều qua phần trước bàn chân khi nhón lên.",
+      "Hạ gót trong tầm thoải mái."
+    ],
+    "description": "",
+    "steps": [
+      "Giữ tạ hai bên thân và đặt phần trước bàn chân lên bệ thấp.",
+      "Ấn phần trước bàn chân để nhón gót.",
+      "Dừng ngắn rồi hạ gót chậm."
+    ],
+    "reference": "https://gymnha.com/exercises/dumbbell-standing-calf-raise-7sz",
+    "setup": "Tạ đơn và bệ thấp"
+  },
+  "0001": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ gấp hông",
+      "Lưng dưới"
+    ],
+    "name": "Gập bụng ba phần tư",
+    "cues": [
+      "Dừng trước khi thân thẳng đứng.",
+      "Hạ từng phần lưng xuống thảm thay vì thả rơi.",
+      "Đỡ nhẹ đầu, giữ cằm cách ngực và tránh kéo cổ."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm ngửa, gập gối và đặt hai chân trên sàn.",
+      "Cuộn thân lên khoảng ba phần tư quãng đường ngồi dậy.",
+      "Hít vào, hạ thân chậm và giữ cổ thư giãn."
+    ]
+  },
+  "2429": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ gấp hông"
+    ],
+    "name": "Gập bụng tư thế ếch",
+    "cues": [
+      "Để gối mở tự nhiên, tránh ép đùi xuống sàn.",
+      "Thu ngắn khoảng cách giữa sườn và hông."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm ngửa, áp hai lòng bàn chân và mở gối.",
+      "Siết bụng, nâng vai và đưa hai tay về phía bàn chân.",
+      "Hạ lưng và vai có kiểm soát."
+    ],
+    "reference": "https://gymnha.com/exercises/frog-crunch-7ya"
+  },
+  "0857": {
+    "target": "Cơ bụng",
+    "equipment": "Ab wheel",
+    "secondary": [
+      "Lưng dưới"
+    ],
+    "name": "Lăn bánh xe tập bụng",
+    "cues": [
+      "Chỉ lăn xa đến khi vẫn giữ được lưng thẳng. Tăng khoảng lăn từ từ."
+    ],
+    "description": "",
+    "steps": [
+      "Quỳ trên đệm, hai tay nắm trục bánh xe dưới vai.",
+      "Siết bụng và lăn bánh về trước đến khi vẫn giữ được lưng ổn định, dừng một nhịp.",
+      "Kéo bánh xe về dưới vai, duy trì lực siết bụng."
+    ],
+    "reference": "https://gymnha.com/exercises/wheel-rollout-7w1"
+  },
+  "0871": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ gấp hông"
+    ],
+    "name": "Gập bụng co gối",
+    "cues": [
+      "Tưởng tượng hai cẳng chân đang đỡ một mặt khay nằm ngang.",
+      "Giữ gối trên hông và tránh vung chân."
+    ],
+    "description": "",
+    "steps": [
+      "Nâng hai chân, gập hông và gối gần vuông góc.",
+      "Giữ chân ổn định, cuộn vai lên khỏi thảm.",
+      "Hạ vai xuống nhưng vẫn giữ chân trên cao."
+    ]
+  },
+  "0274": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ gấp hông"
+    ],
+    "name": "Gập bụng trên sàn",
+    "cues": [
+      "Giữ một khoảng nhỏ giữa cằm và ngực.",
+      "Nhìn chếch lên để tránh kéo cổ."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm ngửa, gập gối và đặt hai chân trên sàn. Đặt tay sau đầu, khuỷu hướng ra ngoài.",
+      "Thở ra, siết bụng để cuộn vai lên khỏi mặt sàn, dừng một nhịp.",
+      "Hít vào, hạ thân chậm và giữ cổ thư giãn."
+    ],
+    "reference": "https://gymnha.com/exercises/crunch-floor-6gd"
+  },
+  "0469": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ gấp hông",
+      "Cơ đùi trong"
+    ],
+    "name": "Gập bụng mở hông",
+    "cues": [
+      "Giảm độ mở gối nếu mặt trong đùi căng khó chịu.",
+      "Giữ hông ổn định, tránh kéo gối về ngực hoặc kéo đầu."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm ngửa, mở hai gối sang bên và đặt mép ngoài bàn chân trên thảm.",
+      "Đặt tay nhẹ sau đầu và nâng hai vai bằng lực cơ bụng.",
+      "Hạ vai chậm, giữ nguyên vị trí chân."
+    ]
+  },
+  "0508": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ gấp hông",
+      "Lưng dưới"
+    ],
+    "name": "Gập bụng kiểu Janda",
+    "cues": [
+      "Giữ lực kéo gót nhẹ và đều khi nâng thân.",
+      "Không giật đầu để lấy đà."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm ngửa, gập gối và kéo gót về phía thân để căng đùi sau. Đặt tay sau đầu, khuỷu hướng ra ngoài.",
+      "Giữ đùi sau căng khi cuộn người ngồi lên, dừng một nhịp.",
+      "Hít vào, hạ thân chậm và giữ cổ thư giãn."
+    ],
+    "reference": "https://gymnha.com/exercises/janda-sit-up-8hg"
+  },
+  "0277": {
+    "target": "Cơ bụng",
+    "equipment": "Decline bench",
+    "secondary": [
+      "Cơ gấp hông"
+    ],
+    "name": "Gập bụng ghế dốc xuống",
+    "cues": [
+      "Bắt đầu với ghế ít dốc. Chỉ cuộn vai lên, giữ hông trên ghế."
+    ],
+    "description": "",
+    "steps": [
+      "Cố định chân trên ghế dốc xuống, nằm tựa lưng vào ghế. Đặt tay sau đầu hoặc khoanh trước ngực.",
+      "Cuộn vai lên khỏi ghế, giữ hông ổn định, dừng một nhịp.",
+      "Hít vào, hạ thân chậm và giữ cổ thư giãn."
+    ],
+    "reference": "https://gymnha.com/exercises/decline-crunch-6h5"
+  },
+  "0282": {
+    "target": "Cơ bụng",
+    "equipment": "Decline bench",
+    "secondary": [
+      "Cơ gấp hông",
+      "Lưng dưới"
+    ],
+    "name": "Ngồi dậy trên ghế dốc xuống",
+    "cues": [
+      "Kiểm tra đệm cố định chân trước khi nằm. Tránh thả lưng rơi xuống ghế."
+    ],
+    "description": "",
+    "steps": [
+      "Cố định chân trên ghế dốc xuống và nằm tựa lưng. Đặt tay sau đầu hoặc khoanh trước ngực.",
+      "Siết bụng để nâng thân lên gần tư thế ngồi, dừng một nhịp.",
+      "Hít vào, hạ thân chậm và giữ cổ thư giãn."
+    ],
+    "reference": "https://gymnha.com/exercises/decline-sit-up-6h0"
+  },
+  "3201": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ gấp hông"
+    ],
+    "name": "Gập bụng một phần tư",
+    "cues": [
+      "Giữ chân trên thảm, tránh rướn cằm hoặc giật vai.",
+      "Chỉ nâng vai vừa khỏi sàn."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm ngửa, duỗi chân, đặt tay bên thân.",
+      "Siết bụng để nhấc vai nhẹ khỏi thảm.",
+      "Dừng ngắn rồi từ từ hạ vai."
+    ]
+  },
+  "0872": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ gấp hông"
+    ],
+    "name": "Gập bụng ngược",
+    "cues": [
+      "Nghĩ đến việc cuộn xương chậu lên thay vì đá chân qua đầu."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm ngửa, nâng hai chân với gối gập.",
+      "Cuộn xương chậu để nhấc hông nhẹ và kéo gối về ngực, dừng một nhịp.",
+      "Hạ hông từ từ, tránh vung chân."
+    ],
+    "reference": "https://gymnha.com/exercises/reverse-crunch-96g"
+  },
+  "0634": {
+    "target": "Cơ bụng",
+    "equipment": "Bench",
+    "secondary": [
+      "Cơ gấp hông"
+    ],
+    "name": "Gập bụng hạ chậm trên ghế",
+    "cues": [
+      "Dành phần lớn thời gian cho pha hạ thân.",
+      "Giữ nhịp thở đều suốt đoạn hạ.",
+      "Giữ hông trên ghế, chân dưới đệm và tránh ngả quá mép ghế."
+    ],
+    "description": "",
+    "steps": [
+      "Kiểm tra đệm giữ chân, nằm trên ghế và khoanh tay trước ngực.",
+      "Siết bụng, cuộn vai và lưng trên lên khỏi ghế.",
+      "Hạ lưng và vai từ từ cho đến khi tựa trên ghế."
+    ],
+    "setup": "Ghế tập có đệm giữ chân"
+  },
+  "0507": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ gấp hông"
+    ],
+    "name": "Gập bụng chữ V",
+    "cues": [
+      "Co nhẹ gối nếu khó nâng đồng thời tay và chân. Không cố chạm chân bằng cách giật cổ."
+    ],
+    "description": "",
+    "steps": [
+      "Nằm ngửa, vươn hai tay qua đầu và duỗi chân.",
+      "Siết bụng, nâng thân và chân cùng lúc, đưa tay về phía bàn chân rồi dừng một nhịp.",
+      "Hạ cả thân và chân chậm."
+    ],
+    "reference": "https://gymnha.com/exercises/jack-knife-floor-6n4"
+  },
+  "1688": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ mông",
+      "Cơ đùi sau"
+    ],
+    "name": "Chùng chân kết hợp xoay thân",
+    "cues": [
+      "Giữ gối trước ổn định khi xoay thân trên.",
+      "Trở về giữa rồi mới đứng lên.",
+      "Xoay thân trên trong tầm thoải mái, tránh vặn gối."
+    ],
+    "description": "",
+    "steps": [
+      "Đặt tay gần hông rồi bước một chân tới trước.",
+      "Hạ gối rồi xoay thân trên về bên chân trước.",
+      "Xoay về giữa, đứng lên và đổi chân."
+    ],
+    "reference": "https://gymnha.com/exercises/lunge-with-twist-7g6"
+  },
+  "0689": {
+    "target": "Cơ bụng",
+    "equipment": "Bench",
+    "secondary": [
+      "Cơ gấp hông"
+    ],
+    "name": "Nâng chân khi ngồi",
+    "cues": [
+      "Giữ điểm tựa hai tay vững.",
+      "Rút ngắn tầm hạ chân nếu thân phải đung đưa.",
+      "Giữ vai ổn định khi thu chân."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi gần mép ghế, hai tay bám ghế và duỗi chân ra trước.",
+      "Nâng đùi và gập gối về gần thân.",
+      "Duỗi chân ra có kiểm soát, giữ gót chân khỏi sàn."
+    ]
+  },
+  "1160": {
+    "target": "Hệ tim mạch",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân",
+      "Cơ vai",
+      "Cơ ngực"
+    ],
+    "name": "Burpee",
+    "cues": [
+      "Đặt tay chắc trước khi đưa chân ra sau.",
+      "Có thể bước từng chân khi cần giảm va chạm.",
+      "Giữ thân thẳng khi đưa chân ra sau. Không cần hạ ngực xuống sàn."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng thẳng rồi hạ người, chống tay xuống sàn.",
+      "Đưa hai chân ra sau vào tư thế chống đẩy.",
+      "Đưa chân về gần tay.",
+      "Đứng lên và bật nhảy, tiếp đất nhẹ."
+    ],
+    "reference": "https://gymnha.com/exercises/burpee-895"
+  },
+  "0501": {
+    "target": "Hệ tim mạch",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân",
+      "Cơ vai",
+      "Cơ tay sau",
+      "Nhóm cơ thân giữa"
+    ],
+    "name": "Burpee kết hợp bật tách chân",
+    "cues": [
+      "Giữ vai trên cổ tay và siết bụng để hông không võng khi mở chân."
+    ],
+    "description": "",
+    "steps": [
+      "Ngồi thấp, đặt hai tay xuống sàn.",
+      "Bật hai chân ra phía sau, mở rộng rồi khép chân.",
+      "Thu chân về gần bàn tay.",
+      "Bật người lên, vươn tay qua đầu và tiếp đất nhẹ."
+    ]
+  },
+  "1201": {
+    "target": "Hệ tim mạch",
+    "equipment": "Dumbbell",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân",
+      "Cơ vai",
+      "Cơ tay sau",
+      "Nhóm cơ thân giữa"
+    ],
+    "name": "Burpee với tạ đơn",
+    "cues": [
+      "Chọn tạ có mặt phẳng chống lăn.",
+      "Giữ cổ tay thẳng, không cần đẩy tạ qua đầu."
+    ],
+    "description": "",
+    "steps": [
+      "Cầm hai tạ đơn có đế phẳng, hạ người đặt tạ chắc trên sàn.",
+      "Đưa hai chân ra sau vào tư thế chống đẩy.",
+      "Đưa chân về gần tay.",
+      "Đứng dậy cùng hai tạ, giữ tạ sát thân."
+    ]
+  },
+  "0630": {
+    "target": "Cơ bụng",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ gấp hông",
+      "Cơ vai",
+      "Cơ đùi trước"
+    ],
+    "name": "Leo núi tại chỗ",
+    "cues": [
+      "Giữ vai trên cổ tay. Giảm tốc nếu hông bắt đầu nảy theo mỗi lần đổi chân."
+    ],
+    "description": "",
+    "steps": [
+      "Chống hai tay dưới vai, duỗi chân ra sau. Siết bụng và giữ thân thẳng.",
+      "Kéo một gối về phía ngực, giữ hông ổn định.",
+      "Đổi chân liên tục, giữ hông thấp và thở đều."
+    ],
+    "reference": "https://gymnha.com/exercises/mountain-climber-6qy"
+  },
+  "3655": {
+    "target": "Hệ tim mạch",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ mông",
+      "Cơ bắp chân"
+    ],
+    "name": "Chùng chân bước tới nâng gối",
+    "cues": [
+      "Đứng vững trên chân trước rồi mới nâng gối sau. Giữ mắt nhìn thẳng."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng hông, siết bụng và nâng gối phải khi đứng trên chân trái.",
+      "Bước chân phải tới trước, gập hai gối khoảng 90 độ.",
+      "Đạp chân phải để nâng gối trái rồi bước tiếp với nhịp đều."
+    ],
+    "reference": "https://gymnha.com/exercises/walking-high-knees-lunge-8wu"
+  },
+  "0798": {
+    "target": "Cơ đùi trước",
+    "equipment": "Stationary bike",
+    "secondary": [
+      "Cơ mông",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Đạp xe tại chỗ",
+    "cues": [
+      "Chỉnh yên để hông không lắc sang hai bên."
+    ],
+    "description": "",
+    "steps": [
+      "Chỉnh vị trí và độ cao yên để gối còn hơi gập khi bàn đạp ở thấp nhất.",
+      "Đặt hai chân lên bàn đạp, tay giữ ghi đông. Cài quai nếu có.",
+      "Đạp nhẹ, giữ lưng thẳng và siết bụng. Tăng lực cản từ từ.",
+      "Giảm tốc độ và lực cản trước khi dừng, sau đó giãn cơ chân."
+    ],
+    "reference": "https://gymnha.com/exercises/stationary-bike-walk-6vm"
+  },
+  "3666": {
+    "target": "Hệ tim mạch",
+    "equipment": "Treadmill",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Đi bộ dốc trên máy",
+    "cues": [
+      "Tăng độ dốc từng ít một. Nếu phải kéo tay vịn để đi tiếp, hãy giảm độ dốc."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng rộng bằng vai, bắt đầu đi chậm trên máy và chọn độ dốc phù hợp.",
+      "Bước đều, siết bụng, giữ lưng thẳng và nhìn về trước.",
+      "Giảm tốc độ và độ dốc trước khi dừng máy."
+    ],
+    "reference": "https://gymnha.com/exercises/walking-on-incline-treadmill-8x5"
+  },
+  "0685": {
+    "target": "Hệ tim mạch",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ bắp chân"
+    ],
+    "name": "Chạy bộ",
+    "cues": [
+      "Thả lỏng vai và bàn tay.",
+      "Tiếp đất gần dưới hông, giữ thân thẳng."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng thẳng, gập nhẹ khuỷu tay.",
+      "Chạy tại chỗ, lần lượt nhấc chân và đánh tay đối bên.",
+      "Duy trì nhịp bước đều, tiếp đất nhẹ."
+    ],
+    "reference": "https://gymnha.com/exercises/run-7sn"
+  },
+  "3671": {
+    "target": "Hệ tim mạch",
+    "equipment": "Bodyweight",
+    "secondary": [
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ mông",
+      "Cơ bắp chân"
+    ],
+    "name": "Bật đổi chân trước sau",
+    "cues": [
+      "Bắt đầu với khoảng cách ngắn giữa hai chân, tăng nhịp khi đã giữ được thăng bằng.",
+      "Giữ thân hướng trước, hơi chùng gối khi tiếp đất và tránh bắt chéo chân."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng một chân trước, một chân sau, hai tay đặt ở hông.",
+      "Bật nhẹ để đổi chân trước và chân sau.",
+      "Tiếp đất mềm rồi đổi chân theo nhịp."
+    ]
+  },
+  "2612": {
+    "target": "Hệ tim mạch",
+    "equipment": "Jump rope",
+    "secondary": [
+      "Cơ bắp chân",
+      "Cơ đùi trước",
+      "Cơ đùi sau",
+      "Cơ mông"
+    ],
+    "name": "Nhảy dây",
+    "cues": [
+      "Chỉ bật đủ cao để dây qua dưới chân."
+    ],
+    "description": "",
+    "steps": [
+      "Đứng hơi gập gối, lòng bàn tay hướng vào trong, đặt dây sau gót chân.",
+      "Xoay cổ tay đưa dây qua đầu.",
+      "Bật nhẹ khi dây tới mũi chân và tiếp đất bằng phần trước bàn chân."
+    ],
+    "reference": "https://gymnha.com/exercises/jump-rope-7dd"
+  }
+}

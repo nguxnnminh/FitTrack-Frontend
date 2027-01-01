@@ -3,12 +3,14 @@ import { Link, useLocation } from 'react-router';
 import { Calendar, Dumbbell, Home, LogOut, Menu, Scale, Settings, User, Utensils } from 'lucide-react';
 
 const shortcuts = [
+  ['/bai-tap', 'Bài tập', Dumbbell],
   ['/ho-so', 'Hồ sơ', Scale],
   ['/so-do', 'Số đo', Calendar],
 ];
 const account = ['/tai-khoan', 'Tài khoản', User];
 const userItems = [['/', 'Trang chủ', Home], ...shortcuts, account];
 const adminItems = [
+  ['/bai-tap', 'Bài tập', Dumbbell],
   ['/', 'Trang chủ', Home],
   account,
 ];
@@ -19,7 +21,7 @@ export function DashboardMenu({ admin, onLogout, logoutPending }) {
   const [open, setOpen] = useState(false);
   useEffect(() => setOpen(false), [pathname]);
   const items = admin ? adminItems : userItems;
-  const primary = ['/', '/ho-so', '/so-do'];
+  const primary = ['/', '/bai-tap'];
   const more = items.filter(([path]) => !primary.includes(path));
   const logout = onLogout && <button type="button" className="nav-pill nav-secondary" disabled={logoutPending} onClick={onLogout}>
     <LogOut size={16} aria-hidden="true" /><span>{logoutPending ? 'Đang thoát…' : 'Đăng xuất'}</span>
