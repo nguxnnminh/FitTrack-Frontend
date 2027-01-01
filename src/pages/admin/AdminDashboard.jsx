@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link, Navigate, useNavigate } from 'react-router';
 import { PageLayout } from '../../components/layout/PageLayout.jsx';
 import { session, submitAuth } from '../../api/auth/auth.js';
+import { ArrowRight, Dumbbell, Eye } from 'lucide-react';
 
 export function AdminDashboard() {
   const [account, setAccount] = useState(undefined);
@@ -38,10 +39,19 @@ export function AdminDashboard() {
     authenticated={account?.role === 'ADMIN'} onLogout={logout} logoutPending={pending}>
     {error && <p role="alert">{error}</p>}
     {account === undefined && !error && <p role="status">Đang kiểm tra phiên đăng nhập…</p>}
-    {account?.role === 'ADMIN' && <section className="card section-stack">
-      <h2>Danh mục bài tập</h2>
-      <p>Thêm bài, cập nhật nội dung và quản lý trạng thái hiển thị.</p>
-      <div><Link className="btn-primary" to="/quan-tri/bai-tap">Quản lý bài tập</Link></div>
-    </section>}
+    {account?.role === 'ADMIN' && <div className="admin-cards">
+      <section className="card admin-card">
+        <span className="admin-card-icon" aria-hidden="true"><Dumbbell size={22} /></span>
+        <h2>Danh mục bài tập</h2>
+        <p>Thêm bài, cập nhật nội dung và quản lý trạng thái hiển thị.</p>
+        <Link className="btn-primary" to="/quan-tri/bai-tap">Quản lý bài tập <ArrowRight size={16} aria-hidden="true" /></Link>
+      </section>
+      <section className="card admin-card">
+        <span className="admin-card-icon" aria-hidden="true"><Eye size={22} /></span>
+        <h2>Giao diện người dùng</h2>
+        <p>Xem ứng dụng đúng như người tập đang thấy.</p>
+        <Link className="admin-button" to="/">Mở giao diện <ArrowRight size={16} aria-hidden="true" /></Link>
+      </section>
+    </div>}
   </PageLayout>;
 }

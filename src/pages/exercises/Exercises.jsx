@@ -2,7 +2,7 @@ import { Difficulty, DifficultyField } from '../../components/exercises/Difficul
 import { Toast } from '../../components/common/Toast.jsx';
 import React, { useEffect, useState } from 'react';
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from 'react-router';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Eye, EyeOff, Pencil, Plus, ShieldCheck } from 'lucide-react';
 import { PageLayout } from '../../components/layout/PageLayout.jsx';
 import { session, submitAuth } from '../../api/auth/auth.js';
 
@@ -78,6 +78,7 @@ export function Exercises({ admin = false }) {
     onLogout={() => run(async () => { await submitAuth('logout'); navigate('/dang-nhap', { replace: true }); })}
     logoutPending={pending}>
     <div className={!id && !admin ? "section-stack fitness-library" : "section-stack"}>
+      {!id && !admin && account?.role === 'ADMIN' && <Link className="admin-return" to="/quan-tri"><ShieldCheck size={16} aria-hidden="true" /><span>Về trang quản trị</span></Link>}
       {!id && !admin && <form className="card exercise-form fitness-filters" key={params.toString()} onSubmit={search} onChange={event => {
         if (event.target.name !== 'query') event.currentTarget.requestSubmit();
       }}>
@@ -133,8 +134,10 @@ export function Exercises({ admin = false }) {
         </div>}
       </>}
       {!id && resource.data && <>
-        {admin && <button className="btn-primary" onClick={() => setEditing({})}>Thêm bài tập</button>}
-        {!admin && account?.role === 'ADMIN' && <Link to="/quan-tri">Về dashboard quản trị</Link>}
+        {admin && <div className="admin-toolbar">
+          <p role="status"><strong>{resource.data.total}</strong> bài tập trong danh mục</p>
+          <button type="button" className="btn-primary" onClick={() => setEditing({})}><Plus size={16} aria-hidden="true" /> Thêm bài tập</button>
+        </div>}
         {admin && editing && <Editor key={editing.id || 'new'} item={editing} pending={pending}
           close={() => setEditing(null)} submit={input => run(async () => {
             await save(editing.id ? ADMIN + '/' + editing.id : ADMIN, editing.id ? 'PUT' : 'POST', input);
@@ -159,7 +162,7 @@ export function Exercises({ admin = false }) {
           </div>
         </aside>}
         <div className="fitness-library-results">
-        <p role="status">{resource.data.total ? resource.data.total + ' bài tập' : 'Không tìm thấy bài tập.'}</p>
+        {(!admin || !resource.data.total) && <p role="status">{resource.data.total ? resource.data.total + ' bài tập' : 'Không tìm thấy bài tập.'}</p>}
         {admin ? <div className="card fitness-admin-table">
           <table>
             <thead><tr><th scope="col">Tên</th><th scope="col">Thông tin</th><th scope="col">Trạng thái</th><th scope="col">Thao tác</th></tr></thead>
@@ -168,20 +171,20 @@ export function Exercises({ admin = false }) {
               <td>{muscleLabel(item.muscle)} · {equipmentLabel(item.equipment)} · <Difficulty value={item.difficulty} /></td>
               <td><span className={item.active ? 'fitness-public-status' : 'fitness-hidden-status'}>{item.active ? 'Đang hiển thị' : 'Đang ẩn'}</span></td>
               <td><div className="exercise-controls">
-                <button type="button" onClick={() => setEditing(item)}>Sửa</button>
+                <button type="button" onClick={() => setEditing(item)}><Pencil size={15} aria-hidden="true" />Sửa</button>
                 {item.active ? <button type="button" disabled={pending} onClick={() => {
                   if (window.confirm('Vô hiệu hóa bài tập này?')) run(async () => {
                     await save(ADMIN + '/' + item.id, 'DELETE');
                     setNotice('Đã ẩn bài tập.');
                     refresh(version + 1);
                   });
-                }}>Ẩn đi</button> : <button type="button" disabled={pending} onClick={() => {
+                }}><EyeOff size={15} aria-hidden="true" />Ẩn đi</button> : <button type="button" disabled={pending} onClick={() => {
                   if (window.confirm('Hiển thị lại bài tập này?')) run(async () => {
                     await save(ADMIN + '/' + item.id + '/reactivate', 'POST');
                     setNotice('Đã hiển thị lại bài tập.');
                     refresh(version + 1);
                   });
-                }}>Hiển thị lại</button>}
+                }}><Eye size={15} aria-hidden="true" />Hiển thị lại</button>}
               </div></td>
             </tr>)}</tbody>
           </table>
