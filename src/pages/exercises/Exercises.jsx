@@ -109,6 +109,7 @@ export function Exercises({ admin = false }) {
         <div><Link className="btn-back" to="/bai-tap"><ArrowLeft size={16} aria-hidden="true" /><span>Quay lại thư viện</span></Link></div>
         <div className="fitness-detail-head">
           <h1>{title}</h1>
+          {resource.data && !admin && <Link className="btn-primary" to={'/ke-hoach?exercise='+encodeURIComponent(id)}>Thêm vào kế hoạch</Link>}
         </div>
         {resource.data && <div className="fitness-detail-grid">
           <div className="fitness-media-column">

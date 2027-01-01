@@ -22,6 +22,7 @@ createRoot(document.getElementById('root')).render(
     <Routes>
       <Route path="/so-do" element={<Measurements />} />
       <Route path="/ho-so" element={<ProfilePage />} />
+      <Route path="/ke-hoach" element={<ProfilePage plan />} />
       <Route path="/" element={<Home />} />
       <Route path="/bai-tap" element={<Exercises />} />
       <Route path="/bai-tap/:id" element={<Exercises />} />

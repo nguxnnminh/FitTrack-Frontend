@@ -1,0 +1,143 @@
+/*
+  Mục lục
+  1. Khung và điều khiển chung
+  2. Đầu trang, lịch tuần
+  3. Thẻ bài tập
+  4. Hàng khởi động, thả lỏng
+  5. Bảng trượt: đổi bài, hướng dẫn
+  6. Hộp ngày tập
+  7. Responsive
+*/
+
+/* 1. Khung và điều khiển chung */
+.weekly { display: grid; gap: 16px; min-width: 0; grid-template-columns: minmax(0, 1fr); container-type: inline-size; }
+.weekly :is(input, select, button) {
+  max-width: 100%; min-height: var(--control-height); padding: 8px 16px;
+  border: 1px solid var(--border); border-radius: 999px; background-color: var(--surface); color: var(--ink); font: inherit;
+}
+.weekly select { padding-right: 44px; }
+.weekly input { display: block; width: 100%; margin-top: 6px; }
+.weekly button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer;
+  font-size: 14px; font-weight: 600; transition: transform .25s var(--ease-spring), border-color .2s;
+}
+.weekly button:not(:disabled):hover { border-color: var(--action); }
+.weekly button:not(:disabled):active { transform: scale(.97); transition-duration: .08s; }
+.weekly button:disabled { cursor: default; opacity: .5; }
+.weekly button.btn-primary { border-color: transparent; background-color: var(--action); }
+.weekly button.wp-ghost { border-color: transparent; background-color: transparent; }
+.weekly button.wp-wide { width: 100%; margin-top: 16px; }
+.wp-actions, .wp-values { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+/* 2. Đầu trang, lịch tuần */
+.wp-head { display: grid; gap: 4px; }
+.wp-head .wp-title { font-size: clamp(26px, 3.2vw, 36px); line-height: 1.15; }
+.wp-meta { color: var(--muted); font-size: 14px; }
+.wp-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+.weekly .wp-week button {
+  flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 12px;
+  min-height: 84px; padding: 12px; border-radius: 18px; text-align: left; overflow-wrap: anywhere; line-height: 1.3;
+}
+.wp-week span { color: var(--muted); font-size: 13px; font-weight: 500; }
+.wp-week small { color: inherit; font-size: 14px; }
+.weekly .wp-week button[aria-pressed="true"] { border-color: var(--sidebar); background-color: var(--sidebar); color: var(--surface); }
+.wp-week [aria-pressed="true"] span { color: #d4d4d4; }
+.weekly .wp-day-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.wp-day-title small { font-size: 14px; font-weight: 400; letter-spacing: 0; }
+.weekly section > .wp-actions { justify-content: space-between; margin: 8px 0 12px; }
+.weekly section > .wp-actions h3 { color: var(--muted); font-size: 13px; letter-spacing: .04em; text-transform: uppercase; }
+
+/* 3. Thẻ bài tập */
+.weekly .wp-card { margin: 0 0 12px; padding: 16px; }
+.wp-row { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr) 128px; align-items: center; gap: 20px; }
+.wp-row > * { min-width: 0; overflow-wrap: anywhere; }
+.weekly .wp-thumbnail-button { position: relative; width: 100%; padding: 0; overflow: hidden; border-radius: 16px; }
+.weekly .wp-thumbnail-button:disabled { opacity: 1; }
+.wp-thumbnail { display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 14px; background: var(--surface-subtle); color: var(--muted); font-size: 13px; font-weight: 400; }
+.wp-thumbnail img { width: 100%; height: 100%; object-fit: contain; }
+.wp-order { position: absolute; top: 10px; left: 10px; min-width: 36px; padding: 4px 10px; border-radius: 10px; background: var(--surface); box-shadow: var(--shadow-card); }
+.wp-body { display: grid; justify-items: start; gap: 10px; }
+.weekly .wp-body h3 { font-size: 20px; line-height: 1.3; }
+.wp-target { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+.wp-target strong { font-size: 18px; }
+.wp-target span { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 14px; }
+.wp-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.wp-chips li { padding: 4px 12px; border-radius: 999px; background: var(--surface-muted); font-size: 13px; }
+.wp-chips .wp-chip-primary { background: var(--status-background); color: var(--status-ink); font-weight: 600; }
+.wp-equipment { color: var(--muted); font-size: 13px; }
+.wp-values label { width: 92px; }
+.wp-map { align-self: stretch; display: grid; place-items: center; border-radius: 14px; background: var(--surface-subtle); }
+.fitness-shell .wp-map .muscle-map { gap: 4px; margin: 0; padding: 8px 4px; }
+.fitness-shell .wp-map .muscle-map svg { width: 54px; }
+
+/* 4. Hàng khởi động, thả lỏng */
+.weekly .wp-compact {
+  display: grid; grid-template-columns: 80px minmax(0, 1fr) auto auto; gap: 12px; width: 100%; margin-bottom: 8px;
+  padding: 8px 16px 8px 8px; border-color: transparent; border-radius: 18px; box-shadow: var(--shadow-card); text-align: left;
+}
+.wp-compact strong { font-weight: 600; }
+.wp-compact span { color: var(--muted); font-weight: 400; }
+
+/* 5. Bảng trượt: đổi bài, hướng dẫn */
+.weekly dialog { width: min(600px, calc(100% - 20px)); max-width: 100%; height: 100dvh; max-height: 100dvh; margin: 0 0 0 auto; padding: 0; border: 0; border-radius: 24px 0 0 24px; }
+.weekly dialog::backdrop { background: #15151585; backdrop-filter: blur(4px); }
+.wp-panel { min-height: 100%; padding: 24px; background: var(--surface); color: var(--ink); }
+.wp-panel-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.wp-panel-header h2 { overflow-wrap: anywhere; }
+.weekly .wp-close { flex: none; width: 44px; height: 44px; padding: 0; }
+.wp-panel > input { margin: 12px 0; }
+.weekly .wp-option { display: grid; grid-template-columns: 120px minmax(0, 1fr) auto; align-items: center; gap: 12px; margin: 10px 0; padding: 10px; border: 1px solid var(--border); border-radius: 18px; }
+.wp-option small { display: block; color: var(--muted); }
+.wp-guide-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-bottom: 16px; padding: 12px 16px; border-radius: 18px; background: var(--surface-subtle); }
+.wp-guide-summary > div:last-child { display: grid; gap: 8px; }
+.fitness-shell .wp-guide-summary .muscle-map { margin: 0; padding: 0; gap: 8px; }
+.fitness-shell .wp-guide-summary .muscle-map svg { width: 64px; }
+.fitness-shell .weekly .wp-guide .card { margin: 0; padding: 12px 0; border: 0; border-radius: 0; background: none; color: var(--ink); box-shadow: none; }
+.fitness-shell .weekly .wp-guide .fitness-cues p { color: var(--ink); }
+.weekly .wp-guide :is(h2, summary) { color: var(--muted); font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.wp-guide details { padding: 4px 0; border-top: 1px solid var(--border); }
+.wp-guide summary { min-height: var(--control-height); padding-block: 10px; cursor: pointer; }
+.wp-guide ul { padding-left: 18px; list-style: disc; }
+.wp-guide li { margin-block: 6px; line-height: 1.6; }
+
+/* 6. Hộp ngày tập */
+.weekly .wp-schedule-dialog { width: min(600px, calc(100% - 28px)); height: fit-content; max-height: calc(100dvh - 28px); margin: auto; border: 1px solid var(--border); border-radius: 24px; }
+.wp-schedule-dialog .wp-panel { min-height: 0; padding: clamp(18px, 4vw, 28px); }
+.wp-schedule-dialog .wp-panel > * + * { margin-top: 16px; }
+.wp-day-choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.weekly .wp-day-choices button { min-width: 62px; }
+.weekly .wp-day-choices button[aria-pressed="true"] { border-color: var(--action); background-color: var(--status-background); color: var(--status-ink); }
+.weekly .wp-day-choices button[aria-pressed="true"]:disabled { opacity: 1; }
+
+/* 7. Responsive (theo bề rộng vùng nội dung) */
+@container (max-width: 820px) {
+  .wp-row { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); }
+  .wp-map { display: none; }
+}
+@container (max-width: 760px) {
+  .wp-week { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@container (max-width: 560px) {
+  .wp-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .weekly .wp-compact { grid-template-columns: 64px minmax(0, 1fr) auto; }
+  .wp-compact strong { grid-column: 2; }
+  .wp-compact span { grid-column: 2; grid-row: 2; }
+  .wp-compact svg { grid-column: 3; grid-row: 1 / span 2; }
+  .wp-compact .wp-thumbnail { grid-row: 1 / span 2; }
+}
+@media (max-width: 640px) {
+  .weekly dialog { width: 100%; border-radius: 0; }
+  .wp-panel { padding: 16px; }
+  .weekly .wp-option { grid-template-columns: 88px minmax(0, 1fr); }
+  .weekly .wp-option button { grid-column: 2; justify-self: start; }
+}
+
+/* Đầu kế hoạch và lịch tuần */
+.wp-head { gap: 8px; }
+.wp-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.wp-tags span { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 4px 12px; border-radius: 999px; background: var(--surface); font-size: var(--text-meta); font-weight: 600; }
+.wp-tags svg { color: var(--accent); }
+.wp-meta:has(svg) { display: flex; align-items: center; gap: 8px; }
+.weekly .wp-week button[data-rest] { border-style: dashed; background: transparent; }
+.weekly .wp-week button[data-rest]:disabled { opacity: .65; }
+.weekly .wp-week button[data-rest][aria-pressed="true"] { background: var(--sidebar); }

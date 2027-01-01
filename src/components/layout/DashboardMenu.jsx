@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router';
 import { Calendar, Dumbbell, Home, LogOut, Menu, Scale, Settings, User, Utensils } from 'lucide-react';
 
 const shortcuts = [
+  ['/ke-hoach', 'Kế hoạch', Calendar],
   ['/bai-tap', 'Bài tập', Dumbbell],
   ['/ho-so', 'Hồ sơ', Scale],
   ['/so-do', 'Số đo', Calendar],
