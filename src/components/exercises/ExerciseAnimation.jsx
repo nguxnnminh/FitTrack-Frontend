@@ -22,7 +22,7 @@ export function ExerciseAnimation({ exercise }) {
     });
   }, [playing, useVideo, path]);
 
-  if (!gif && !video) return <p>Chưa có minh họa trên máy này.</p>;
+  if (!gif && !video) return <p className="exercise-preview exercise-preview--empty">Chưa có minh họa</p>;
 
   function toggle() {
     setFailed(false);

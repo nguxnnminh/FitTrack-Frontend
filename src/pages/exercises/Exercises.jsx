@@ -152,7 +152,7 @@ export function Exercises() {
             <h2><Link to={'/bai-tap/' + item.id}>{exerciseTitle(item)}</Link></h2>
             <p>{muscleLabel(item.muscle)} · {equipmentLabel(item.equipment)}</p>
             <Difficulty value={item.difficulty} />
-            {item.animationSlug && <ExerciseAnimation exercise={item} />}
+            <ExerciseAnimation exercise={item} />
           </article>)}
         </div>}
         <div className="exercise-controls">
