@@ -1,3 +1,4 @@
+import { WeeklyPlan } from './WeeklyPlan.jsx';
 import { goals, legacyWeightLabel, loadProfile } from '../../api/profile/profile.js';
 import { Toast } from '../../components/common/Toast.jsx';
 import React, { useEffect, useState } from 'react';
@@ -36,9 +37,7 @@ const choiceInfo = {
 };
 const picks = [['goal', Target, 0], ['experience', Trophy, 1], ['activityLevel', Activity, 2]];
 
-// Cuộn tới thẻ lựa chọn khi vừa hiện, vì lúc lưu người dùng đang ở cuối biểu mẫu
-
-export function ProfilePage() {
+export function ProfilePage({ plan = false }) {
   const location = useLocation();
   const [step, setStep] = useState(0);
   const [choices, setChoices] = useState({});
@@ -98,6 +97,12 @@ export function ProfilePage() {
     } finally { setSaving(false); }
   }
   if (expired) return <Navigate replace to="/dang-nhap" state={{returnTo:location.pathname + location.search}} />;
+  const exercise = new URLSearchParams(location.search).get('exercise');
+  function clearExercise() {
+    const params = new URLSearchParams(location.search);
+    params.delete('exercise');
+    navigate({pathname:location.pathname,search:params.toString()}, {replace:true});
+  }
   const latest = new Date();
   latest.setFullYear(latest.getFullYear()-18);
   const maxDate = [latest.getFullYear(),String(latest.getMonth()+1).padStart(2,'0'),String(latest.getDate()).padStart(2,'0')].join('-');
@@ -132,20 +137,20 @@ export function ProfilePage() {
         required={!['bodyFatPct','targetWeightKg','targetBodyFatPct'].includes(name)} />
     </label>;
   }
-  return <PageLayout title="Hồ sơ và mục tiêu" exerciseShell authenticated onLogout={logout} logoutPending={leaving}>
+  return <PageLayout title={plan ? 'Kế hoạch' : 'Hồ sơ và mục tiêu'} exerciseShell authenticated onLogout={logout} logoutPending={leaving}>
     <div className="section-stack">
-      {<div><Link className="text-link" to="/so-do">Số đo và lịch sử</Link></div>}
+      {!plan && <div><Link className="text-link" to="/so-do">Số đo và lịch sử</Link></div>}
       {error && summary === undefined && <div className="notice" role="alert">{error} <button className="text-link" onClick={() => setRetry(retry+1)}>Thử lại</button></div>}
       {summary !== undefined && <Toast message={error} tone="error" onClose={() => setError('')} />}
-      
       <Toast message={notice} onClose={() => setNotice('')} />
       {summary === undefined && !error && <p className="notice" role="status">Đang tải hồ sơ…</p>}
-      {profile && <section className="profile-stats" aria-label="Năng lượng ước tính">
+      {profile && !plan && <section className="profile-stats" aria-label="Năng lượng ước tính">
         <div className="card"><h2>Chuyển hóa cơ bản (BMR)</h2><p className="stat-value">{kcal(summary.bmr)}</p></div>
         <div className="card"><h2>Tổng năng lượng tiêu hao (TDEE)</h2><p className="stat-value">{kcal(summary.tdee)}</p></div>
       </section>}
-      {summary !== undefined &&
+      {plan && profile ? <WeeklyPlan profile={profile} exercise={exercise} onExerciseAdded={clearExercise}/> : summary !== undefined &&
         <form className="profile-form" onSubmit={save} noValidate>
+          {plan && <p className="notice">Hoàn tất hồ sơ để vào kế hoạch.</p>}
           <div className="profile-main">
             <div className="step-head">
               <p aria-live="polite">Bước {step + 1} / {groups.length} · {groups[step][0]}</p>

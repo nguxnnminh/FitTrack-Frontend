@@ -44,7 +44,7 @@ export function AuthForm({ registering = false }) {
     try {
       await submitAuth(registering ? 'register' : 'login', data);
       const returnTo = location.state?.returnTo;
-      const destination = ['/ho-so', '/so-do'].includes(returnTo?.split('?')[0])
+      const destination = ['/ho-so', '/so-do', '/ke-hoach'].includes(returnTo?.split('?')[0])
         ? returnTo : '/';
       const account = registering ? null : await session();
       navigate(registering ? '/dang-nhap' : account?.role === 'ADMIN' ? '/quan-tri' : destination, {
