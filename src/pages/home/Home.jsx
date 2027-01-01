@@ -3,6 +3,7 @@ import { Link, Navigate, useNavigate } from 'react-router';
 import { goals, legacyWeightLabel, loadProfile } from '../../api/profile/profile.js';
 import { session, submitAuth } from '../../api/auth/auth.js';
 import { PageLayout } from '../../components/layout/PageLayout.jsx';
+import { WeightTrend } from '../../components/home/OverviewCharts.jsx';
 import { Zap } from 'lucide-react';
 
 export function Home() {
@@ -128,9 +129,11 @@ export function Home() {
                 
                 <article className="card card--dark">
                   <h3>Cân nặng</h3>
+                  <WeightTrend fallback={latest?.weightKg} />
                   <p>Chiều cao · {metric(latest?.heightCm, 'cm')}</p>
                   <p>Mỡ cơ thể · {metric(latest?.bodyFatPct, '%')}</p>
                   <div className="profile-actions">
+                    <Link className="overview-link" style={{ color: 'inherit' }} to="/so-do">Số đo và lịch sử</Link>
                     <Link className="overview-profile-link" style={{ color: 'inherit' }} to="/ho-so">Cập nhật hồ sơ</Link>
                   </div>
                 </article>

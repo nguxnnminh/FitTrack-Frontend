@@ -4,6 +4,7 @@ import { BrowserRouter, Link, Route, Routes } from 'react-router';
 import { ArrowRight } from 'lucide-react';
 import { PageLayout } from './components/layout/PageLayout.jsx';
 import { AuthForm } from './pages/auth/AuthForm.jsx';
+import { Measurements } from './pages/profile/Measurements.jsx';
 import { ProfilePage } from './pages/profile/ProfilePage.jsx';
 
 import { Home } from './pages/home/Home.jsx';
@@ -16,6 +17,7 @@ import './styles/design.css';
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>
     <Routes>
+      <Route path="/so-do" element={<Measurements />} />
       <Route path="/ho-so" element={<ProfilePage />} />
       <Route path="/" element={<Home />} />
       <Route path="/tai-khoan" element={<AccountPage />} />

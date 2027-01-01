@@ -134,6 +134,7 @@ export function ProfilePage() {
   }
   return <PageLayout title="Hồ sơ và mục tiêu" exerciseShell authenticated onLogout={logout} logoutPending={leaving}>
     <div className="section-stack">
+      {<div><Link className="text-link" to="/so-do">Số đo và lịch sử</Link></div>}
       {error && summary === undefined && <div className="notice" role="alert">{error} <button className="text-link" onClick={() => setRetry(retry+1)}>Thử lại</button></div>}
       {summary !== undefined && <Toast message={error} tone="error" onClose={() => setError('')} />}
       
