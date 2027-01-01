@@ -6,16 +6,16 @@ import { ArrowLeft } from 'lucide-react';
 import { PageLayout } from '../../components/layout/PageLayout.jsx';
 import { session, submitAuth } from '../../api/auth/auth.js';
 
-import { API } from '../../api/exercises/exercises.js';
+import { API, ADMIN, save } from '../../api/exercises/exercises.js';
 import { useResource } from '../../hooks/exercises/useResource.js';
 import { muscles, equipment, muscleLabel, muscleOptions, equipmentLabel, equipmentOptions, exerciseTitle } from '../../utils/exercises/labels.js';
-import { SelectField } from '../../components/exercises/Editor.jsx';
+import { Editor, SelectField } from '../../components/exercises/Editor.jsx';
 import { MuscleMap } from '../../components/exercises/MuscleMap.jsx';
 import { LocalizedExercise } from '../../components/exercises/LocalizedExercise.jsx';
 import { EquipmentPhoto } from '../../components/exercises/EquipmentPhoto.jsx';
 import { ExerciseAnimation } from '../../components/exercises/ExerciseAnimation.jsx';
 
-export function Exercises() {
+export function Exercises({ admin = false }) {
   const [params, setParams] = useSearchParams();
   const { id } = useParams();
   const navigate = useNavigate();
@@ -24,12 +24,12 @@ export function Exercises() {
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
   const [pending, setPending] = useState(false);
-
+  const [editing, setEditing] = useState(null);
   const [mapOpen, setMapOpen] = useState(false);
   const page = Number(params.get('page') || '0');
   const query = params.toString().replace(/(^|&)muscle=([^&]*)/g,
     (_, separator, value) => separator + 'muscle=' + value.replace(/%2F/gi, '/'));
-  const url = id ? API + '/' + id : API + '?' + query;
+  const url = id ? API + '/' + id : (admin ? ADMIN : API) + '?' + query;
   const resource = useResource(url, version);
   useEffect(() => {
     const controller = new AbortController();
@@ -70,13 +70,13 @@ export function Exercises() {
   }
 
   if (resource.error?.status === 401) return <Navigate to="/dang-nhap" replace />;
-  const title = id ? (resource.data ? exerciseTitle(resource.data) : 'Chi tiết bài tập') : 'Danh mục bài tập';
+  const title = admin ? 'Quản lý bài tập' : id ? (resource.data ? exerciseTitle(resource.data) : 'Chi tiết bài tập') : 'Danh mục bài tập';
 
-  return <PageLayout title={title} exerciseShell hideIntro={true} authenticated={Boolean(account)}
+  return <PageLayout title={title} exerciseShell hideIntro={Boolean(id) || !admin} admin={admin} authenticated={Boolean(account)}
     onLogout={() => run(async () => { await submitAuth('logout'); navigate('/dang-nhap', { replace: true }); })}
     logoutPending={pending}>
-    <div className={!id ? "section-stack fitness-library" : "section-stack"}>
-      {!id && <form className="card exercise-form fitness-filters" key={params.toString()} onSubmit={search} onChange={event => {
+    <div className={!id && !admin ? "section-stack fitness-library" : "section-stack"}>
+      {!id && !admin && <form className="card exercise-form fitness-filters" key={params.toString()} onSubmit={search} onChange={event => {
         if (event.target.name !== 'query') event.currentTarget.requestSubmit();
       }}>
         <h1>Tất cả bài tập</h1>
@@ -129,7 +129,16 @@ export function Exercises() {
         </div>}
       </>}
       {!id && resource.data && <>
-        {<aside className="card fitness-muscle-panel" aria-label="Lọc theo nhóm cơ">
+        {admin && <button className="btn-primary" onClick={() => setEditing({})}>Thêm bài tập</button>}
+        {!admin && account?.role === 'ADMIN' && <Link to="/quan-tri/bai-tap">Quản lý bài tập</Link>}
+        {admin && editing && <Editor key={editing.id || 'new'} item={editing} pending={pending}
+          close={() => setEditing(null)} submit={input => run(async () => {
+            await save(editing.id ? ADMIN + '/' + editing.id : ADMIN, editing.id ? 'PUT' : 'POST', input);
+            setEditing(null);
+            setNotice('Đã lưu bài tập.');
+            refresh(version + 1);
+          })} />}
+        {!admin && <aside className="card fitness-muscle-panel" aria-label="Lọc theo nhóm cơ">
           <h2>Nhóm cơ</h2>
           <MuscleMap primary={params.get('muscle')} onPick={selectMuscle} />
           <div className="fitness-muscle-options">
@@ -147,7 +156,26 @@ export function Exercises() {
         </aside>}
         <div className="fitness-library-results">
         <p role="status">{resource.data.total ? resource.data.total + ' bài tập' : 'Không tìm thấy bài tập.'}</p>
-        {<div className="fitness-results">
+        {admin ? <div className="card fitness-admin-table">
+          <table>
+            <thead><tr><th scope="col">Tên</th><th scope="col">Thông tin</th><th scope="col">Trạng thái</th><th scope="col">Thao tác</th></tr></thead>
+            <tbody>{resource.data.items.map(item => <tr key={item.id}>
+              <th scope="row">{exerciseTitle(item)}</th>
+              <td>{muscleLabel(item.muscle)} · {equipmentLabel(item.equipment)} · <Difficulty value={item.difficulty} /></td>
+              <td><span className={item.active ? 'fitness-public-status' : 'fitness-hidden-status'}>{item.active ? 'Đang hiển thị' : 'Đang ẩn'}</span></td>
+              <td><div className="exercise-controls">
+                <button type="button" onClick={() => setEditing(item)}>Sửa</button>
+                {item.active && <button type="button" disabled={pending} onClick={() => {
+                  if (window.confirm('Vô hiệu hóa bài tập này?')) run(async () => {
+                    await save(ADMIN + '/' + item.id, 'DELETE');
+                    setNotice('Đã ẩn bài tập.');
+                    refresh(version + 1);
+                  });
+                }}>Ẩn đi</button>}
+              </div></td>
+            </tr>)}</tbody>
+          </table>
+        </div> : <div className="fitness-results">
           {resource.data.items.map(item => <article className="card exercise-row" key={item.id}>
             <h2><Link to={'/bai-tap/' + item.id}>{exerciseTitle(item)}</Link></h2>
             <p>{muscleLabel(item.muscle)} · {equipmentLabel(item.equipment)}</p>

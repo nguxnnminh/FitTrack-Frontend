@@ -10,6 +10,7 @@ const shortcuts = [
 const account = ['/tai-khoan', 'Tài khoản', User];
 const userItems = [['/', 'Trang chủ', Home], ...shortcuts, account];
 const adminItems = [
+  ['/quan-tri/bai-tap', 'Quản trị', Settings],
   ['/bai-tap', 'Bài tập', Dumbbell],
   ['/', 'Trang chủ', Home],
   account,

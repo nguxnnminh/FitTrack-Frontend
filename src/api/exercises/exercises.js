@@ -1,4 +1,5 @@
 export const API = '/api/v1/exercises';
+export const ADMIN = '/api/v1/admin/exercises';
 export async function request(url, options = {}) {
   const response = await fetch(url, options);
   if (!response.ok) {
@@ -8,4 +9,13 @@ export async function request(url, options = {}) {
     throw error;
   }
   return response.status === 200 ? response.json() : null;
+}
+
+export async function save(url, method, input) {
+  const csrf = await request('/api/v1/auth/csrf');
+  return request(url, {
+    method,
+    headers: { [csrf.headerName]: csrf.token, 'Content-Type': 'application/json' },
+    body: input ? JSON.stringify(input) : undefined,
+  });
 }

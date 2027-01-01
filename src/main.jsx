@@ -23,6 +23,7 @@ createRoot(document.getElementById('root')).render(
       <Route path="/" element={<Home />} />
       <Route path="/bai-tap" element={<Exercises />} />
       <Route path="/bai-tap/:id" element={<Exercises />} />
+      <Route path="/quan-tri/bai-tap" element={<Exercises key="admin" admin />} />
       <Route path="/tai-khoan" element={<AccountPage />} />
       <Route path="/dang-ky" element={<AuthForm key="register" registering />} />
       <Route path="/dang-nhap" element={<AuthForm key="login" />} />
