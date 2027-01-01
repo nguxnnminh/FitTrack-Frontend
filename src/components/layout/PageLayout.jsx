@@ -84,6 +84,7 @@ export function PageLayout({
                     <span className="sidebar-icon-badge"><HomeIcon size={16} aria-hidden="true" /></span>
                     <span>Hôm nay</span>
                   </Link>
+                  <Link className="sidebar-link" to="/bai-tap"><span className="sidebar-icon-badge"><Dumbbell size={16} aria-hidden="true" /></span><span>Bài tập</span></Link>
                   <Link className="sidebar-link" to="/tai-khoan" aria-current={pathname === '/tai-khoan' ? 'page' : undefined}>
                     <span className="sidebar-icon-badge"><User size={16} aria-hidden="true" /></span>
                     <span>Tài khoản</span>
@@ -113,6 +114,7 @@ export function PageLayout({
                 <HomeIcon size={16} aria-hidden="true" />
                 <span>Hôm nay</span>
               </Link>
+              <Link className="mobile-nav-item" to="/bai-tap"><Dumbbell size={16} aria-hidden="true" /><span>Bài tập</span></Link>
               <Link className="mobile-nav-item" to="/tai-khoan" aria-current={pathname === '/tai-khoan' ? 'page' : undefined}>
                 <User size={16} aria-hidden="true" />
                 <span>Tài khoản</span>

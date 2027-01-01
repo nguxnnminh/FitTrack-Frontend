@@ -151,8 +151,9 @@
 }
 .fitness-shell .fitness-results:not(.fitness-results-admin) .exercise-row:hover { transform: translateY(-3px); box-shadow: 0 10px 24px #16161618; }
 /* Bài chưa có hình vẫn giữ tên và thông tin ở đáy thẻ, thẳng hàng với thẻ bên cạnh */
-.fitness-shell .fitness-results:not(.fitness-results-admin) .exercise-row:not(:has(.exercise-preview))::before {
-  content: 'Chưa có minh họa'; order: -1; flex: 1; display: grid; place-items: center; min-height: 160px;
+.fitness-shell .exercise-preview.exercise-preview--empty {
+  grid-template-rows: 1fr; place-items: center; min-height: 160px; margin: 0; padding: 12px;
+  align-self: stretch; text-align: center;
   border-radius: 16px; background: var(--surface-subtle); color: var(--muted); font-size: 13px;
 }
 

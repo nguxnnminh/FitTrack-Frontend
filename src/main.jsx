@@ -9,6 +9,7 @@ import { ProfilePage } from './pages/profile/ProfilePage.jsx';
 
 import { Home } from './pages/home/Home.jsx';
 import { AccountPage } from './pages/account/AccountPage.jsx';
+import { Exercises } from './pages/exercises/Exercises.jsx';
 import './styles/common/style.css';
 import './styles/exercises/exercise-shell.css';
 import './styles/profile/profile.css';
@@ -20,6 +21,8 @@ createRoot(document.getElementById('root')).render(
       <Route path="/so-do" element={<Measurements />} />
       <Route path="/ho-so" element={<ProfilePage />} />
       <Route path="/" element={<Home />} />
+      <Route path="/bai-tap" element={<Exercises />} />
+      <Route path="/bai-tap/:id" element={<Exercises />} />
       <Route path="/tai-khoan" element={<AccountPage />} />
       <Route path="/dang-ky" element={<AuthForm key="register" registering />} />
       <Route path="/dang-nhap" element={<AuthForm key="login" />} />
