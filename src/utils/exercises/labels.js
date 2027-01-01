@@ -13,6 +13,7 @@ export const options = values => Object.fromEntries(values.map(value => [value, 
 const shortTitleWords = new Set(['a', 'an', 'and', 'at', 'by', 'for', 'in', 'of', 'on', 'or', 'the', 'to', 'with']);
 
 export function exerciseTitle(exercise) {
+  if (exercise.guideCustom) return exercise.alias;
   if (gymplan[exercise.animationSlug]) return gymplan[exercise.animationSlug].name;
   if (!exercise.animationSlug?.startsWith('gymvisual-')) return exercise.alias;
 
@@ -24,3 +25,4 @@ export function exerciseTitle(exercise) {
     return lower.replace(/[a-z]/, letter => letter.toUpperCase());
   }).join('');
 }
+

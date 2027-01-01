@@ -34,7 +34,7 @@ export function PageLayout({
       <a className="skip-link" href="#main-content">Chuyển đến nội dung chính</a>
       <header className="app-bar">
         <div className="app-bar-inner">
-          <Link className="brand" to="/" translate="no"><FitTrackLogo /> FITTRACK</Link>
+          <Link className="brand" to={admin ? "/quan-tri" : "/"} translate="no"><FitTrackLogo /> {admin ? "FITTRACK ADMIN" : "FITTRACK"}</Link>
           {authenticated && <DashboardMenu admin={admin} onLogout={onLogout} logoutPending={logoutPending} />}
         </div>
       </header>

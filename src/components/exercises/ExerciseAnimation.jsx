@@ -3,8 +3,8 @@ import gymplan from './gymplan.json';
 import { localGifId } from '../../utils/exercises/media.js';
 
 export function ExerciseAnimation({ exercise }) {
-  const gif = localGifId(exercise.animationSlug);
-  const video = gymplan[exercise.animationSlug]?.video;
+  const gif = exercise.mediaSource === "GYMPLAN" ? null : localGifId(exercise.animationSlug);
+  const video = exercise.mediaSource === "GIF" ? null : gymplan[exercise.animationSlug]?.video;
   const [useVideo, setUseVideo] = useState(Boolean(video));
   const [expanded, setExpanded] = useState(false);
   const [failed, setFailed] = useState(false);

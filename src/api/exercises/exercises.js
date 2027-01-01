@@ -4,7 +4,8 @@ export async function request(url, options = {}) {
   const response = await fetch(url, options);
   if (!response.ok) {
     const messages = { 400: 'Thông tin bài tập chưa hợp lệ.', 401: 'Vui lòng đăng nhập.', 403: 'Bạn không có quyền thực hiện thao tác này.', 404: 'Không tìm thấy bài tập.' };
-    const error = new Error(messages[response.status] || 'Yêu cầu chưa thành công. Vui lòng thử lại.');
+    const conflict = response.status === 409 ? await response.json().catch(() => null) : null;
+    const error = new Error(conflict?.message || messages[response.status] || 'Yêu cầu chưa thành công. Vui lòng thử lại.');
     error.status = response.status;
     throw error;
   }

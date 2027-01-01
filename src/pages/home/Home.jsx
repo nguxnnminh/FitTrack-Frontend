@@ -89,6 +89,7 @@ export function Home() {
               <div className="overview-left">
                 <div>
                   <h1>Hồ sơ sức khỏe</h1>
+                  {account.role === 'ADMIN' && <Link className="text-link" to="/quan-tri">Về dashboard quản trị</Link>}
                   <p className="page-subtitle" style={{ marginTop: 6 }}>Xin chào <Link to="/tai-khoan">{account.email}</Link></p>
                 </div>
 

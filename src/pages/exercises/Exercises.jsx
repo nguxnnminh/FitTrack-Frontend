@@ -9,7 +9,8 @@ import { session, submitAuth } from '../../api/auth/auth.js';
 import { API, ADMIN, save } from '../../api/exercises/exercises.js';
 import { useResource } from '../../hooks/exercises/useResource.js';
 import { muscles, equipment, muscleLabel, muscleOptions, equipmentLabel, equipmentOptions, exerciseTitle } from '../../utils/exercises/labels.js';
-import { Editor, SelectField } from '../../components/exercises/Editor.jsx';
+import { SelectField } from '../../components/exercises/Editor.jsx';
+import { Editor } from '../../components/admin/ExerciseEditor.jsx';
 import { MuscleMap } from '../../components/exercises/MuscleMap.jsx';
 import { LocalizedExercise } from '../../components/exercises/LocalizedExercise.jsx';
 import { EquipmentPhoto } from '../../components/exercises/EquipmentPhoto.jsx';
@@ -70,6 +71,7 @@ export function Exercises({ admin = false }) {
   }
 
   if (resource.error?.status === 401) return <Navigate to="/dang-nhap" replace />;
+  if (admin && resource.error?.status === 403) return <Navigate to="/" replace />;
   const title = admin ? 'Quản lý bài tập' : id ? (resource.data ? exerciseTitle(resource.data) : 'Chi tiết bài tập') : 'Danh mục bài tập';
 
   return <PageLayout title={title} exerciseShell hideIntro={Boolean(id) || !admin} admin={admin} authenticated={Boolean(account)}
@@ -118,19 +120,21 @@ export function Exercises({ admin = false }) {
             <div className="card"><dt>Độ khó</dt><dd><Difficulty value={resource.data.difficulty} /></dd></div>
           </dl>
           <div className="fitness-detail-cards">
-            {/^(gymvisual|gymplan)-/.test(resource.data.animationSlug)
+            {!resource.data.guideCustom && /^(gymvisual|gymplan)-/.test(resource.data.animationSlug)
               ? <LocalizedExercise exercise={resource.data} />
               : <>
                 <section className="card"><h2>Cơ tác động</h2><MuscleMap primary={resource.data.muscle} secondary={resource.data.secondaryMuscles} /><p>Cơ chính: {muscleLabel(resource.data.muscle)}</p><p>Cơ phụ: {resource.data.secondaryMuscles || 'Chưa có dữ liệu'}</p></section>
-                <section className="card"><h2>Kỹ thuật</h2><p>{resource.data.instructions}</p></section>
-                <section className="card fitness-cues"><h2>Lưu ý</h2><p>{resource.data.safety}</p></section>
+                <section className="card"><h2>Cách thực hiện</h2>{resource.data.preparation && <p><strong>Chuẩn bị</strong> · {resource.data.preparation}</p>}<p style={{ whiteSpace: 'pre-line' }}>{resource.data.instructions}</p></section>
+                <section className="card fitness-cues"><h2>Lưu ý</h2><p style={{ whiteSpace: 'pre-line' }}>{resource.data.safety}</p></section>
+                {resource.data.tips && <section className="card"><h2>Mẹo</h2><p style={{ whiteSpace: 'pre-line' }}>{resource.data.tips}</p></section>}
+                {resource.data.description && <section className="card"><h2>Về bài tập này</h2><p>{resource.data.description}</p></section>}
               </>}
           </div>
         </div>}
       </>}
       {!id && resource.data && <>
         {admin && <button className="btn-primary" onClick={() => setEditing({})}>Thêm bài tập</button>}
-        {!admin && account?.role === 'ADMIN' && <Link to="/quan-tri/bai-tap">Quản lý bài tập</Link>}
+        {!admin && account?.role === 'ADMIN' && <Link to="/quan-tri">Về dashboard quản trị</Link>}
         {admin && editing && <Editor key={editing.id || 'new'} item={editing} pending={pending}
           close={() => setEditing(null)} submit={input => run(async () => {
             await save(editing.id ? ADMIN + '/' + editing.id : ADMIN, editing.id ? 'PUT' : 'POST', input);
@@ -165,13 +169,19 @@ export function Exercises({ admin = false }) {
               <td><span className={item.active ? 'fitness-public-status' : 'fitness-hidden-status'}>{item.active ? 'Đang hiển thị' : 'Đang ẩn'}</span></td>
               <td><div className="exercise-controls">
                 <button type="button" onClick={() => setEditing(item)}>Sửa</button>
-                {item.active && <button type="button" disabled={pending} onClick={() => {
+                {item.active ? <button type="button" disabled={pending} onClick={() => {
                   if (window.confirm('Vô hiệu hóa bài tập này?')) run(async () => {
                     await save(ADMIN + '/' + item.id, 'DELETE');
                     setNotice('Đã ẩn bài tập.');
                     refresh(version + 1);
                   });
-                }}>Ẩn đi</button>}
+                }}>Ẩn đi</button> : <button type="button" disabled={pending} onClick={() => {
+                  if (window.confirm('Hiển thị lại bài tập này?')) run(async () => {
+                    await save(ADMIN + '/' + item.id + '/reactivate', 'POST');
+                    setNotice('Đã hiển thị lại bài tập.');
+                    refresh(version + 1);
+                  });
+                }}>Hiển thị lại</button>}
               </div></td>
             </tr>)}</tbody>
           </table>

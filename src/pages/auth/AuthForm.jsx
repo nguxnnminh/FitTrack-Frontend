@@ -2,7 +2,7 @@ import { Toast } from '../../components/common/Toast.jsx';
 import React, { useEffect, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { Activity, ArrowRight, Dumbbell, Utensils } from 'lucide-react';
-import { submitAuth } from '../../api/auth/auth.js';
+import { session, submitAuth } from '../../api/auth/auth.js';
 import { FitTrackLogo, PageLayout } from '../../components/layout/PageLayout.jsx';
 import { registrationPasswordHint, registrationPasswordStrength, validNewPassword } from '../../password-policy.js';
 import { PasswordField } from '../../components/auth/PasswordField.jsx';
@@ -46,7 +46,8 @@ export function AuthForm({ registering = false }) {
       const returnTo = location.state?.returnTo;
       const destination = ['/ho-so', '/so-do'].includes(returnTo?.split('?')[0])
         ? returnTo : '/';
-      navigate(registering ? '/dang-nhap' : destination, {
+      const account = registering ? null : await session();
+      navigate(registering ? '/dang-nhap' : account?.role === 'ADMIN' ? '/quan-tri' : destination, {
         replace: true,
         state: registering ? { registered: true } : undefined,
       });
